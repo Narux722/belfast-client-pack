@@ -1,6 +1,6 @@
 # belfast client pack
 
-The bundles the local CDN of [belfast](https://github.com/Narux722/belfast) (single-player branch) serves to the official EN game client, and the local CDN's configuration. With this pack the client installed from its APK downloads, the first time it opens, the patched scripts and tables, the event screens recovered from older official asset lists and the art of each rotation: nothing is copied into the device by hand.
+The bundles the local CDN of [Belfast Chronicle](https://github.com/Narux722/belfast-chronicle) (single-player branch) serves to the official EN game client, and the local CDN's configuration. With this pack the client installed from its APK downloads, the first time it opens, the patched scripts and tables, the event screens recovered from older official asset lists and the art of each rotation: nothing is copied into the device by hand.
 
 | | |
 |---|---|
@@ -8,7 +8,7 @@ The bundles the local CDN of [belfast](https://github.com/Narux722/belfast) (sin
 | Game client | EN 9.3.397 (APK 9.3.23) |
 | Bundles | 1164 (426 MB) |
 | Rotations | 17 |
-| Built for | belfast `5757211e`, rotation `r06` when built |
+| Built for | belfast `229657d5`, rotation `r06` when built |
 
 ## Install
 
