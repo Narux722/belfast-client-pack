@@ -1,0 +1,67 @@
+{
+ "activity_banner": {
+  "1": {
+   "time": "stop"
+  },
+  "2": {
+   "time": "stop"
+  },
+  "3": {
+   "time": "stop"
+  },
+  "4": {
+   "time": "stop"
+  },
+  "5": {
+   "time": "stop"
+  },
+  "6": {
+   "time": "stop"
+  },
+  "7": {
+   "time": "stop"
+  },
+  "8": {
+   "time": "stop"
+  },
+  "9": {
+   "time": "stop"
+  },
+  "9001": {
+   "id": 9001,
+   "param": [
+    "scene activity",
+    {
+     "id": 4626
+    }
+   ],
+   "pic": "temp1",
+   "time": "always",
+   "type": 2
+  },
+  "9002": {
+   "id": 9002,
+   "param": [
+    "scene activity",
+    {
+     "id": 50804
+    }
+   ],
+   "pic": "temp2",
+   "time": "always",
+   "type": 2
+  },
+  "9003": {
+   "id": 9003,
+   "param": [
+    "scene activity",
+    {
+     "id": 4565
+    }
+   ],
+   "pic": "temp3",
+   "time": "always",
+   "type": 2
+  }
+ }
+}

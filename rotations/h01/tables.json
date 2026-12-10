@@ -1,0 +1,43 @@
+{
+ "activity_banner": {
+  "1": {
+   "time": "stop"
+  },
+  "2": {
+   "time": "stop"
+  },
+  "3": {
+   "time": "stop"
+  },
+  "4": {
+   "time": "stop"
+  },
+  "5": {
+   "time": "stop"
+  },
+  "6": {
+   "time": "stop"
+  },
+  "7": {
+   "time": "stop"
+  },
+  "8": {
+   "time": "stop"
+  },
+  "9": {
+   "time": "stop"
+  },
+  "9001": {
+   "id": 9001,
+   "param": [
+    "scene activity",
+    {
+     "id": 30253
+    }
+   ],
+   "pic": "temp1",
+   "time": "always",
+   "type": 2
+  }
+ }
+}

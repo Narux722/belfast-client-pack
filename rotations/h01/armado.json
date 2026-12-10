@@ -1,0 +1,18 @@
+{
+ "rotacion": "h01",
+ "armado": "2026-12-08 13:59:14",
+ "paquetes": {
+  "mainuibanner/temp10": {
+   "firma": "4b885f29b1f5f1397aeb778e391c8896",
+   "md5": "2718e6ea27bf71a9f93cb77fd689aeb8",
+   "tamaño": 184742,
+   "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp1": {
+   "firma": "25347ca1358a34372474e14b7d4b9c94",
+   "md5": "4f4ca520b6063ea258e3f35585b677f2",
+   "tamaño": 145966,
+   "de": "_rot-pantalla"
+  }
+ }
+}

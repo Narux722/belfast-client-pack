@@ -1,0 +1,72 @@
+{
+ "rotacion": "r05",
+ "armado": "2026-12-08 14:00:33",
+ "paquetes": {
+  "mainuibanner/temp10": {
+   "firma": "52a0e2f43cb433bbd8dcf7aa473af465",
+   "md5": "8e85e41ad0529a46ce2cf2fe7c932c8b",
+   "tamaño": 184242,
+   "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp1": {
+   "firma": "84c3b511fb3f3b34afbbe957543fbe9b",
+   "md5": "5f07606262803fc072ebbc63321d2e8b",
+   "tamaño": 145984,
+   "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp2": {
+   "firma": "d53b8b5aa506d1ac0ab5cf9828b72d46",
+   "md5": "6d996f83d742556e2b3d1454096f018c",
+   "tamaño": 140737,
+   "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp3": {
+   "firma": "da4cb3a89cfee1e9c15109b8cdd8d724",
+   "md5": "452d6c1926691d594a62fe5cd0b0f1fd",
+   "tamaño": 140476,
+   "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp4": {
+   "firma": "daf95af4791dfe8c780ae36106a638cb",
+   "md5": "c8d76bed6234a1189ea5121628eaf77f",
+   "tamaño": 145004,
+   "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp5": {
+   "firma": "6e32b00dcbe856e1cb4641370263cb73",
+   "md5": "7b900b570be3c7ea99326004065e91b2",
+   "tamaño": 147355,
+   "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp6": {
+   "firma": "b0c2dbb6d834e2ad864319e2b2407e4b",
+   "md5": "d5f82cf8938671a74c396901814eccde",
+   "tamaño": 139742,
+   "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp7": {
+   "firma": "c83c4db1ea59823df759b91be73d20ea",
+   "md5": "c26a258650eaccd9ebab27133688a4a7",
+   "tamaño": 139800,
+   "de": "_rot-pantalla"
+  },
+  "ui/activityuipage/newyearshrinepage_atlas": {
+   "firma": "b97b8caf421a07bc952fe1d5ba6a29e7",
+   "md5": "994dfe2e4d6c64326f11f805dcfec379",
+   "tamaño": 806801,
+   "de": "_rot-variantes"
+  },
+  "ui/activityuipage/vampireskinpage2_atlas": {
+   "firma": "800f17e2fad1c2ebba87f0fa01c77e53",
+   "md5": "d2de4029a55250ba6cfe5f8a68ef0396",
+   "tamaño": 890140,
+   "de": "_rot-variantes"
+  },
+  "bg/bg_worldcruise_1": {
+   "firma": "4e5ecf7754a88952a45c301904bb9722",
+   "md5": "5377940123304ddffe0ec01a11f63c16",
+   "tamaño": 1294414,
+   "de": "_rot-variantes"
+  }
+ }
+}

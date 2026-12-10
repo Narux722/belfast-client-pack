@@ -1,0 +1,48 @@
+{
+ "rotacion": "r10",
+ "armado": "2026-12-08 14:01:20",
+ "paquetes": {
+  "mainuibanner/temp10": {
+   "firma": "413ee14bfd39dd5f3f7a8fb8e396cc25",
+   "md5": "911fc9045788222a74bd64b91e431768",
+   "tamaño": 184770,
+   "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp1": {
+   "firma": "d605d11870a92befca4d15bc73b3fa29",
+   "md5": "42af092e72c4a60041c332c71978bd3c",
+   "tamaño": 145043,
+   "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp2": {
+   "firma": "8de3199dac54430d39d32f3aa51e7dad",
+   "md5": "e7bbe5326ca6e73a9a9382a453f4331a",
+   "tamaño": 142365,
+   "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp3": {
+   "firma": "dbec6741dbcda6d7a59935754ec67515",
+   "md5": "2d94cee60f9a5b610d06f3042764553b",
+   "tamaño": 141837,
+   "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp4": {
+   "firma": "761b8a2d0372244e9133d472cde6c116",
+   "md5": "619a56dc3190147af9a7960a4559dd0a",
+   "tamaño": 144658,
+   "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp5": {
+   "firma": "57478d5db2aafefd2bbe3ce4c5568741",
+   "md5": "668f0fbd905e59d0fbb00fd4da8158e7",
+   "tamaño": 146940,
+   "de": "_rot-pantalla"
+  },
+  "ui/activityuipage/anniversaryussevenloginpage_atlas": {
+   "firma": "e834e017d3f983242e17af15b3a0c7f3",
+   "md5": "16a8b3abfc74a48be45430a314bce3bd",
+   "tamaño": 403247,
+   "de": "_rot-variantes"
+  }
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "rotacion": "r04",
+ "armado": "2026-12-08 14:00:23",
+ "paquetes": {
+  "mainuibanner/temp10": {
+   "firma": "3d5c077dae2cb5ff292c7e2727bca91e",
+   "md5": "a721e4a8c472fbeb9184c2e46a6e17d3",
+   "tamaño": 184508,
+   "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp1": {
+   "firma": "b949104c747378c0a938d6dd62e17287",
+   "md5": "e88d7051a2e545493bdb5b33e81ec751",
+   "tamaño": 146184,
+   "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp2": {
+   "firma": "13d56d2a71a2b432f2a9031df01c80b1",
+   "md5": "cbb69f861b742f0b520f9463fceeb832",
+   "tamaño": 141851,
+   "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp3": {
+   "firma": "1842f5df0bc586b6fee020fcac7961d7",
+   "md5": "c9da7a6ae45c837ba21f20976903e227",
+   "tamaño": 141902,
+   "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp4": {
+   "firma": "82af1ceb34e2ea0bb9d72fe82255c0c4",
+   "md5": "e6a72c1fce362e443d325945caf0cd6a",
+   "tamaño": 144530,
+   "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp5": {
+   "firma": "d5971f28021ed494fa7ffe31b020b04d",
+   "md5": "3bf958275c5cf6e2e89e5391289ae0f2",
+   "tamaño": 148310,
+   "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp6": {
+   "firma": "26bdb9243a4720a38c1d9595ba19b0f0",
+   "md5": "54057356f428dc34eddcb00cbc438eab",
+   "tamaño": 139127,
+   "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp7": {
+   "firma": "6e85e08c1efddf5603b299397f17fda2",
+   "md5": "4246262adf7c5f8d42f2485231530d01",
+   "tamaño": 140342,
+   "de": "_rot-pantalla"
+  },
+  "ui/activityuipage/collectioneventptpage_atlas": {
+   "firma": "6d6fa6cb478bdcb421fc4eaf6d164217",
+   "md5": "a68fb858d54ef38fce0112ebe537fd18",
+   "tamaño": 942750,
+   "de": "_rot-variantes"
+  },
+  "ui/activityuipage/piratepage_atlas": {
+   "firma": "63eb831569244b61796da333c1a29f20",
+   "md5": "aac6b367848a49931e49f0787f49fca8",
+   "tamaño": 585165,
+   "de": "_rot-variantes"
+  },
+  "ui/activityuipage/javelindressskinpage_atlas": {
+   "firma": "f12a15b690be9341c5842054721a9a62",
+   "md5": "ef28e6b5cfa39ee8d4b0dce41a055ed9",
+   "tamaño": 937450,
+   "de": "_rot-variantes"
+  },
+  "bg/bg_worldcruise_1": {
+   "firma": "9d2328f10d2b7418aea37c36b4e39ef4",
+   "md5": "0a15886ae74ccfad310b6da8033d5456",
+   "tamaño": 1370778,
+   "de": "_rot-variantes"
+  }
+ }
+}

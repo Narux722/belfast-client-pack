@@ -1,0 +1,139 @@
+{
+ "activity_banner": {
+  "1": {
+   "time": "stop"
+  },
+  "2": {
+   "time": "stop"
+  },
+  "3": {
+   "time": "stop"
+  },
+  "4": {
+   "time": "stop"
+  },
+  "5": {
+   "time": "stop"
+  },
+  "6": {
+   "time": "stop"
+  },
+  "7": {
+   "time": "stop"
+  },
+  "8": {
+   "time": "stop"
+  },
+  "9": {
+   "time": "stop"
+  },
+  "9001": {
+   "id": 9001,
+   "param": [
+    "scene activity",
+    {
+     "id": 5860
+    }
+   ],
+   "pic": "temp1",
+   "time": "always",
+   "type": 2
+  },
+  "9002": {
+   "id": 9002,
+   "param": [
+    "scene activity",
+    {
+     "id": 5749
+    }
+   ],
+   "pic": "temp2",
+   "time": "always",
+   "type": 2
+  },
+  "9003": {
+   "id": 9003,
+   "param": [
+    "scene core activity",
+    {
+     "coreName": "RyzaCoreActivityUI"
+    }
+   ],
+   "pic": "temp3",
+   "time": "always",
+   "type": 2
+  },
+  "9004": {
+   "id": 9004,
+   "param": [
+    "scene activity",
+    {
+     "id": 4663
+    }
+   ],
+   "pic": "temp4",
+   "time": "always",
+   "type": 2
+  },
+  "9005": {
+   "id": 9005,
+   "param": [
+    "scene activity",
+    {
+     "id": 5890
+    }
+   ],
+   "pic": "temp5",
+   "time": "always",
+   "type": 2
+  },
+  "9006": {
+   "id": 9006,
+   "param": [
+    "scene activity",
+    {
+     "id": 4635
+    }
+   ],
+   "pic": "temp6",
+   "time": "always",
+   "type": 2
+  },
+  "9007": {
+   "id": 9007,
+   "param": [
+    "scene activity",
+    {
+     "id": 4598
+    }
+   ],
+   "pic": "temp7",
+   "time": "always",
+   "type": 2
+  },
+  "9008": {
+   "id": 9008,
+   "param": [
+    "scene activity",
+    {
+     "id": 4793
+    }
+   ],
+   "pic": "temp8",
+   "time": "always",
+   "type": 2
+  },
+  "9009": {
+   "id": 9009,
+   "param": [
+    "scene activity",
+    {
+     "id": 4683
+    }
+   ],
+   "pic": "temp9",
+   "time": "always",
+   "type": 2
+  }
+ }
+}

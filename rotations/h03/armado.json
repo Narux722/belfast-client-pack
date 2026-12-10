@@ -1,0 +1,30 @@
+{
+ "rotacion": "h03",
+ "armado": "2026-12-08 13:59:31",
+ "paquetes": {
+  "mainuibanner/temp10": {
+   "firma": "7f795630f9d745882d68a953d335776c",
+   "md5": "4e45c73f368040bbf1f631893ddd95d1",
+   "tamaño": 178450,
+   "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp1": {
+   "firma": "c7f123abe9f2ed3ba1713514161d7ae2",
+   "md5": "1e3ce3b12b7863d56f8ad2db261a225e",
+   "tamaño": 141457,
+   "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp2": {
+   "firma": "db0f24fde53e01a0d16bce0b07103476",
+   "md5": "f7deb139a027d5335fc308513349c91a",
+   "tamaño": 141504,
+   "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp3": {
+   "firma": "c78e6dfd9c7158943012a9df59600f64",
+   "md5": "7723b480d998f4e0799ab8c016b85676",
+   "tamaño": 138324,
+   "de": "_rot-pantalla"
+  }
+ }
+}

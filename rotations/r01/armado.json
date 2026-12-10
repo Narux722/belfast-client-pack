@@ -1,0 +1,96 @@
+{
+ "rotacion": "r01",
+ "armado": "2026-12-08 13:59:52",
+ "paquetes": {
+  "mainuibanner/temp10": {
+   "firma": "50e69f00feacc8d25fdf3586c127e997",
+   "md5": "760b55b3d3fbbb90983b5e0eab730be6",
+   "tamaño": 185135,
+   "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp1": {
+   "firma": "b4cfad0808212e623d0740f204c709c0",
+   "md5": "2a2c65433c84aa4fc004ce8fc348b646",
+   "tamaño": 146248,
+   "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp2": {
+   "firma": "bb62dab8b1b5fee93f4abc60aaeba739",
+   "md5": "530e2c3869953abe67de67b875841691",
+   "tamaño": 142400,
+   "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp3": {
+   "firma": "57ee9a1c9147a26f0df1999d2e52da66",
+   "md5": "2ef80b18d620bf70155c390608b4b034",
+   "tamaño": 141778,
+   "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp4": {
+   "firma": "d586458f20d00625459eecc706b0a74d",
+   "md5": "88710a58c1aedf48dc61f5503cceb26f",
+   "tamaño": 145018,
+   "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp5": {
+   "firma": "3749fa6c06a76ebdf98f6a3265582cda",
+   "md5": "a0cb99fc49eee41380e0c32723faf642",
+   "tamaño": 148023,
+   "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp6": {
+   "firma": "95b4441ec889beb3729250ead5e84a05",
+   "md5": "e0e3ac3a6ae5aa48bd3af7daee5baca2",
+   "tamaño": 140053,
+   "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp7": {
+   "firma": "ccd7bed31e55e38fde44538286e01794",
+   "md5": "e3f73a8e63cbf0af77788d7cd5c4fa41",
+   "tamaño": 140150,
+   "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp8": {
+   "firma": "7bf6743d40b431df84856d9b2bc59e80",
+   "md5": "3d3f49bedceb8ba7c39e35a46dbf8f52",
+   "tamaño": 131774,
+   "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp9": {
+   "firma": "428f8f472b675dce8c32c3ba29700ff8",
+   "md5": "c47c7353f4ca1cf07d5acdf066867111",
+   "tamaño": 138187,
+   "de": "_rot-pantalla"
+  },
+  "ui/activityuipage/royalfortunepage_atlas": {
+   "firma": "c67fecc281065182d5579be149cf5dc0",
+   "md5": "62d53029de736ef618657eaf032bac85",
+   "tamaño": 2647674,
+   "de": "_rot-variantes"
+  },
+  "ui/activityuipage/monopolyptpage_atlas": {
+   "firma": "679b5b6fdf1f52f96ac57c76ffd2131b",
+   "md5": "ce5efc48cac89274283f51178938a6fa",
+   "tamaño": 572445,
+   "de": "_rot-variantes"
+  },
+  "ui/activityuipage/neihuadaskinpage_atlas": {
+   "firma": "5918553e9b01ccfc3d60f88ff4181353",
+   "md5": "38b8d5fcb7920685690d8e7aff3d6902",
+   "tamaño": 485136,
+   "de": "_rot-variantes"
+  },
+  "ui/activityuipage/bulvxieerspskinpage_atlas": {
+   "firma": "fd2c7b9beae117b9d1dc2843e372323f",
+   "md5": "1baa9b4d346d8d9d3b4f005c55310f3d",
+   "tamaño": 452022,
+   "de": "_rot-variantes"
+  },
+  "bg/bg_worldcruise_1": {
+   "firma": "25790bde82bd633ce1055e9e5151ccef",
+   "md5": "5f7bfc699d09e48b92901ccea192a1a5",
+   "tamaño": 1268150,
+   "de": "_rot-variantes"
+  }
+ }
+}
