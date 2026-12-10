@@ -8,7 +8,7 @@ The bundles the local CDN of [belfast](https://github.com/Narux722/belfast) (sin
 | Game client | EN 9.3.397 (APK 9.3.23) |
 | Bundles | 1164 (426 MB) |
 | Rotations | 17 |
-| Built for | belfast `690b7cab`, rotation `r06` when built |
+| Built for | belfast `5757211e`, rotation `r06` when built |
 
 ## Install
 
@@ -29,6 +29,7 @@ The server finds `client-pack/local_cdn.json` by itself when the installation ha
 | `mirror/` | the pinned version's hash lists and the group file of the basic download; while in use, the local CDN also keeps here what it relays from the official CDN (git ignores it) |
 | `local_cdn.json` | the local CDN's configuration, paths relative to it |
 | `PACK.json`, `SHA256SUMS` | what was built and each file's sum |
-| `images/rotations/` | screenshots of each rotation's event pages in the game, shown in belfast's README |
+| `images/rotations/` | one image per rotation (its event pages in the game), shown in belfast's README |
+| `images/captures/` | three sheets per rotation from a walkthrough of the game's Events tab: the tabs, where each entry leads, the event cards |
 
 See [NOTICE.md](NOTICE.md).
