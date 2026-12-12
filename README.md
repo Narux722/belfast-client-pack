@@ -4,18 +4,18 @@ The bundles the local CDN of [Belfast Chronicle](https://github.com/Narux722/bel
 
 | | |
 |---|---|
-| Pack version | `v2026.12.0` |
+| Pack version | `v2026.12.2` |
 | Game client | EN 9.3.397 (APK 9.3.23) |
 | Bundles | 1164 (426 MB) |
 | Rotations | 17 |
-| Built for | belfast `229657d5`, rotation `r06` when built |
+| Built for | belfast `2192b1d9`, rotation `r06` when built |
 
 ## Install
 
 From the folder that holds belfast's `data` folder, with the tag of the belfast release you run:
 
 ```
-git clone --depth 1 --branch v2026.12.0 https://github.com/Narux722/belfast-client-pack client-pack
+git clone --depth 1 --branch v2026.12.2 https://github.com/Narux722/belfast-client-pack client-pack
 ```
 
 The server finds `client-pack/local_cdn.json` by itself when the installation has no `data/EN/server/local_cdn.json` of its own. The whole procedure, from a PC with nothing to the game, is belfast's `INSTALL-CLIENT.md`.

@@ -1,8 +1,8 @@
 {
-  "version": "v2026.12.0",
+  "version": "v2026.12.2",
   "client": "9.3.397",
   "apk": "9.3.23",
-  "belfast_commit": "229657d5",
+  "belfast_commit": "2192b1d9",
   "built_for": {
     "rotation": "r06",
     "generation": "crono-2026-12",
@@ -44,5 +44,5 @@
     "$pichash$41$45514169a0d52eff"
   ],
   "basic_download_group": "d87a254fb63c23b2bd365942979fa01d",
-  "built": "2026-12-09 22:38:35"
+  "built": "2026-12-11 22:26:32"
 }
