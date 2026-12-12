@@ -1,6 +1,6 @@
 # Notice
 
-The files under `bundles/`, `rotations/` and `mirror/` are, or are derived from, assets of the game Azur Lane, which belong to their owners (Manjuu, Yongshi and Yostar). They are not covered by the GPL-3.0 license of belfast and no license over them is granted here. They are modified only so that the game client can work with a private server for a single player, and they are of no use without a copy of the game client.
+The files under `bundles/`, `rotations/`, `icons/` and `mirror/` are, or are derived from, assets of the game Azur Lane, which belong to their owners (Manjuu, Yongshi and Yostar). They are not covered by the GPL-3.0 license of belfast and no license over them is granted here. They are modified (the icons are not) only so that the game client can work with a private server for a single player, and they are of no use without a copy of the game client.
 
 This repository is not affiliated with or endorsed by the game's owners. If you hold rights over any of these files and want them removed, open an issue in https://github.com/Narux722/belfast-chronicle and they will be removed.
 

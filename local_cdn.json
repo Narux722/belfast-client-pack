@@ -2345,12 +2345,12 @@
   "server_tables": "servidor/tablas",
   "rotations": "rotations",
   "mirror": "mirror",
-  "client_files": "client-files/assets",
+  "client_files": "icons",
   "built_for": {
     "rotation": "r06",
     "generation": "crono-2026-12",
     "activated_at": "2026-12-10",
     "resumed_at": "2026-12-12",
-    "built": "2026-12-12 17:01:21"
+    "built": "2026-12-12 21:23:08"
   }
 }
