@@ -1,17 +1,17 @@
 {
-  "version": "v2026.12.2",
-  "client": "9.3.397",
-  "apk": "9.3.23",
-  "belfast_commit": "2192b1d9",
+  "version": "v2026.12.3",
+  "client": "9.4.82",
+  "apk": "9.4.3",
+  "belfast_commit": "76564db5",
   "built_for": {
     "rotation": "r06",
     "generation": "crono-2026-12",
     "activated_at": "2026-12-10",
     "resumed_at": "2026-12-12",
-    "built": "2026-12-08 06:58:18"
+    "built": "2026-12-12 17:01:21"
   },
-  "bundles": 1164,
-  "bundles_mb": 426.0,
+  "bundles": 1169,
+  "bundles_mb": 427.1,
   "rotations": [
     "h01",
     "h02",
@@ -32,17 +32,17 @@
     "r13"
   ],
   "hash_lists": [
-    "$azhash$9$3$397$e0e51846fb770a61",
-    "$bgmhash$35$0d91c3fc54424fd2",
-    "$cipherhash$85$f9975409735a9f2d",
-    "$cvhash$856$d14095735c3eaead",
-    "$dormhash$309$f9a794c0b4dcd109",
-    "$l2dhash$977$f20d39ee7096c6a4",
-    "$mangahash$151$85ec4f068ca9a8a6",
-    "$maphash$106$7592ee0eab81ffad",
-    "$paintinghash$674$ff41d014ef6b6bf8",
-    "$pichash$41$45514169a0d52eff"
+    "$azhash$9$4$82$de5a73c5bf3ddf14",
+    "$bgmhash$37$6288cc41044c3e37",
+    "$cipherhash$87$57cf085f8af5ea67",
+    "$cvhash$860$04b58bfb9c715f0e",
+    "$dormhash$311$ad15e6a990d9372f",
+    "$l2dhash$980$d6772fe90646c61d",
+    "$mangahash$153$7091664be4f1375c",
+    "$maphash$108$c700bf022c0f4165",
+    "$paintinghash$678$c45a4338bc7c27cc",
+    "$pichash$45$7b6022c5c4af478a"
   ],
-  "basic_download_group": "d87a254fb63c23b2bd365942979fa01d",
-  "built": "2026-12-11 22:26:32"
+  "basic_download_group": "0392935a0303702384ce17bbfb047840",
+  "built": "2026-12-12 17:01:34"
 }

@@ -1,7 +1,9 @@
 # What the local CDN writes here while it is used
 .local_cdn.sums
+client-files/
 mirror/**
 !mirror/android/
 !mirror/android/hash/
 !mirror/android/hash/*
 !mirror/android/resource/
+!mirror/android/resource/0392935a0303702384ce17bbfb047840

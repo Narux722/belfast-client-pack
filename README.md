@@ -4,18 +4,18 @@ The bundles the local CDN of [Belfast Chronicle](https://github.com/Narux722/bel
 
 | | |
 |---|---|
-| Pack version | `v2026.12.2` |
-| Game client | EN 9.3.397 (APK 9.3.23) |
-| Bundles | 1164 (426 MB) |
+| Pack version | `v2026.12.3` |
+| Game client | EN 9.4.82 (APK 9.4.3) |
+| Bundles | 1169 (427 MB) |
 | Rotations | 17 |
-| Built for | belfast `2192b1d9`, rotation `r06` when built |
+| Built for | belfast `76564db5`, rotation `r06` when built |
 
 ## Install
 
 From the folder that holds belfast's `data` folder, with the tag of the belfast release you run:
 
 ```
-git clone --depth 1 --branch v2026.12.2 https://github.com/Narux722/belfast-client-pack client-pack
+git clone --depth 1 --branch v2026.12.3 https://github.com/Narux722/belfast-client-pack client-pack
 ```
 
 The server finds `client-pack/local_cdn.json` by itself when the installation has no `data/EN/server/local_cdn.json` of its own. The whole procedure, from a PC with nothing to the game, is belfast's `INSTALL-CLIENT.md`.
@@ -27,6 +27,7 @@ The server finds `client-pack/local_cdn.json` by itself when the installation ha
 | `bundles/` | the bundles served instead of the official ones, and the ones the official lists don't have |
 | `rotations/` | each rotation's own bundles and table rows; the server serves the running one |
 | `mirror/` | the pinned version's hash lists and the group file of the basic download; while in use, the local CDN also keeps here what it relays from the official CDN (git ignores it) |
+| `client-files/` | not in the repository: the place for the game's unpacked OBB, which gives the back-office its pictures (optional, see belfast's `INSTALL-CLIENT.md`) |
 | `local_cdn.json` | the local CDN's configuration, paths relative to it |
 | `PACK.json`, `SHA256SUMS` | what was built and each file's sum |
 | `images/rotations/` | one image per rotation (its event pages in the game), shown in belfast's README |

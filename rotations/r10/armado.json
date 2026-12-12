@@ -1,47 +1,47 @@
 {
  "rotacion": "r10",
- "armado": "2026-12-08 14:01:20",
+ "armado": "2026-12-12 14:01:57",
  "paquetes": {
   "mainuibanner/temp10": {
-   "firma": "413ee14bfd39dd5f3f7a8fb8e396cc25",
-   "md5": "911fc9045788222a74bd64b91e431768",
-   "tamaño": 184770,
+   "firma": "236745e36fb5ee9a6d2ad8c0e32d9f59",
+   "md5": "23d6d6eaa8f01d3864a3b3f6b9a5a4d3",
+   "tamaño": 183427,
    "de": "_rot-pantalla"
   },
   "mainuibanner/temp1": {
-   "firma": "d605d11870a92befca4d15bc73b3fa29",
-   "md5": "42af092e72c4a60041c332c71978bd3c",
-   "tamaño": 145043,
+   "firma": "725cf7d9687521c382c1c1d347f83309",
+   "md5": "16256bee9fba9beb7ceda21849f59814",
+   "tamaño": 143615,
    "de": "_rot-pantalla"
   },
   "mainuibanner/temp2": {
-   "firma": "8de3199dac54430d39d32f3aa51e7dad",
-   "md5": "e7bbe5326ca6e73a9a9382a453f4331a",
-   "tamaño": 142365,
+   "firma": "c5baac587b1093221657b1f5396913d2",
+   "md5": "ce7889bb03c836afdd1e81ee189a1131",
+   "tamaño": 142498,
    "de": "_rot-pantalla"
   },
   "mainuibanner/temp3": {
-   "firma": "dbec6741dbcda6d7a59935754ec67515",
-   "md5": "2d94cee60f9a5b610d06f3042764553b",
-   "tamaño": 141837,
+   "firma": "fb967f125351ac7fb14defc61ebad4da",
+   "md5": "67810d409247ac9f7e209024bd215bda",
+   "tamaño": 141730,
    "de": "_rot-pantalla"
   },
   "mainuibanner/temp4": {
-   "firma": "761b8a2d0372244e9133d472cde6c116",
-   "md5": "619a56dc3190147af9a7960a4559dd0a",
-   "tamaño": 144658,
+   "firma": "679c16b2acbd54fbed52e487d3b0e328",
+   "md5": "37b6053b21b99ad6508f60453b6f358b",
+   "tamaño": 144335,
    "de": "_rot-pantalla"
   },
   "mainuibanner/temp5": {
-   "firma": "57478d5db2aafefd2bbe3ce4c5568741",
-   "md5": "668f0fbd905e59d0fbb00fd4da8158e7",
-   "tamaño": 146940,
+   "firma": "433fcc9843b7a615bdf1d4315a46d1c0",
+   "md5": "9675aabfaf6f4ad8080cea5076409bec",
+   "tamaño": 145558,
    "de": "_rot-pantalla"
   },
   "ui/activityuipage/anniversaryussevenloginpage_atlas": {
-   "firma": "e834e017d3f983242e17af15b3a0c7f3",
-   "md5": "16a8b3abfc74a48be45430a314bce3bd",
-   "tamaño": 403247,
+   "firma": "a50c4bf1bd68d730796d7dd1260a40ea",
+   "md5": "2acdbef81439d947dbb497d80ab2f2af",
+   "tamaño": 403248,
    "de": "_rot-variantes"
   }
  }

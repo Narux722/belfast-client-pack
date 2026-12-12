@@ -1,47 +1,47 @@
 {
  "rotacion": "r08",
- "armado": "2026-12-08 14:00:59",
+ "armado": "2026-12-12 14:01:40",
  "paquetes": {
   "mainuibanner/temp10": {
-   "firma": "e8e757f894686ff43669c9674b061768",
-   "md5": "ffccaa3b76e82556ebe45bb3e80ae440",
-   "tamaño": 184683,
+   "firma": "ad2b958bb29c2ad01899f921aa4832d0",
+   "md5": "c23316fe8039811c8247755496fd14e3",
+   "tamaño": 185022,
    "de": "_rot-pantalla"
   },
   "mainuibanner/temp1": {
-   "firma": "6a1301d7aa67fb9fb6797115da0e8129",
-   "md5": "6c93570b67640b0f96e81c1f14401e96",
-   "tamaño": 146076,
+   "firma": "75eda99bc6ecf52e68794a7590e6118b",
+   "md5": "c6ec1d73e9007ad9ee32a5b606191b64",
+   "tamaño": 144625,
    "de": "_rot-pantalla"
   },
   "mainuibanner/temp2": {
-   "firma": "1b40333c594b8461cc2aa8e9445cd7e1",
-   "md5": "668fcdf9d99a4397d447063533b32ada",
-   "tamaño": 142034,
+   "firma": "92f44b4b14223e1d5d1af0ee905b2631",
+   "md5": "f4f7d7d882e14a3b60f6e4fc6a3ae1ae",
+   "tamaño": 142164,
    "de": "_rot-pantalla"
   },
   "mainuibanner/temp3": {
-   "firma": "211fde2c55bf85518d5443027a8ac0cc",
-   "md5": "97f6fe9d0d66b8842ef43a6a498748fc",
-   "tamaño": 140709,
+   "firma": "b56dd732ec8c185a4289c4ca19216101",
+   "md5": "61455f7baf0a1773326286932019c772",
+   "tamaño": 140603,
    "de": "_rot-pantalla"
   },
   "mainuibanner/temp4": {
-   "firma": "d4d4c300e3d581729601369236a5124c",
-   "md5": "874415a2ec66e67bf07454d65a635048",
-   "tamaño": 142458,
+   "firma": "4fa7aee8608296aa8b73f87d18938e4c",
+   "md5": "238709049ba2c21d7e6c19b2c948a1c6",
+   "tamaño": 142111,
    "de": "_rot-pantalla"
   },
   "mainuibanner/temp5": {
-   "firma": "c44215afe0416bc36d209861cd4c3597",
-   "md5": "f46f7c3a810c2839fc52f439bda2b4e2",
-   "tamaño": 147607,
+   "firma": "ebc5c7c70525a8c924e5e853a1d5efab",
+   "md5": "ac72a70d2d9bc6710ff08348b1a3618b",
+   "tamaño": 146369,
    "de": "_rot-pantalla"
   },
   "mainuibanner/temp6": {
-   "firma": "247866b1fd5dd37ed3fd44a797ad99fb",
-   "md5": "5d530b0992272f0f0b533d82b859af3e",
-   "tamaño": 139840,
+   "firma": "579b86bcd1801df9d8955083154f3466",
+   "md5": "3b79f8ade6a4c24beb6a5c3758dae21d",
+   "tamaño": 148051,
    "de": "_rot-pantalla"
   }
  }

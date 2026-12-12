@@ -5,6 +5,9 @@
   "public_url": "http://10.0.2.2:8090",
   "upstream": "",
   "overrides": {
+    "activitybanner/boletin_51410": "bundles/activitybanner/boletin_51410",
+    "activitybanner/boletin_51695": "bundles/activitybanner/boletin_51695",
+    "activitybanner/boletin_51698": "bundles/activitybanner/boletin_51698",
     "activitybanner/rot_mapas_1000003": "bundles/activitybanner/rot_mapas_1000003",
     "activitybanner/rot_mapas_1000023": "bundles/activitybanner/rot_mapas_1000023",
     "activitybanner/rot_mapas_1000043": "bundles/activitybanner/rot_mapas_1000043",
@@ -113,6 +116,7 @@
     "activitybanner/rot_nucleo_51301": "bundles/activitybanner/rot_nucleo_51301",
     "activitybanner/rot_nucleo_51402": "bundles/activitybanner/rot_nucleo_51402",
     "activitybanner/rot_nucleo_51616": "bundles/activitybanner/rot_nucleo_51616",
+    "activitybanner/rot_nucleo_51695": "bundles/activitybanner/rot_nucleo_51695",
     "activitybanner/rot_nucleo_5984": "bundles/activitybanner/rot_nucleo_5984",
     "activitybanner/rot_nucleo_6025": "bundles/activitybanner/rot_nucleo_6025",
     "activitybanner/rot_nucleo_7301": "bundles/activitybanner/rot_nucleo_7301",
@@ -650,6 +654,7 @@
     "linkbutton_mellow/text_event_aprilfool": "bundles/linkbutton_mellow/text_event_aprilfool",
     "linkbutton_mellow/text_event_senran": "bundles/linkbutton_mellow/text_event_senran",
     "loadingbg/bg_build_rot_30452": "bundles/loadingbg/bg_build_rot_30452",
+    "loadingbg/bg_build_rot_30857": "bundles/loadingbg/bg_build_rot_30857",
     "loadingbg/bg_build_rot_30878": "bundles/loadingbg/bg_build_rot_30878",
     "loadingbg/bg_build_rot_30879": "bundles/loadingbg/bg_build_rot_30879",
     "loadingbg/bg_build_rot_30880": "bundles/loadingbg/bg_build_rot_30880",
@@ -1171,6 +1176,9 @@
     "ui/z46skinrepage": "bundles/ui/z46skinrepage"
   },
   "added": [
+    "activitybanner/boletin_51410",
+    "activitybanner/boletin_51695",
+    "activitybanner/boletin_51698",
     "activitybanner/rot_mapas_1000003",
     "activitybanner/rot_mapas_1000023",
     "activitybanner/rot_mapas_1000043",
@@ -1279,6 +1287,7 @@
     "activitybanner/rot_nucleo_51301",
     "activitybanner/rot_nucleo_51402",
     "activitybanner/rot_nucleo_51616",
+    "activitybanner/rot_nucleo_51695",
     "activitybanner/rot_nucleo_5984",
     "activitybanner/rot_nucleo_6025",
     "activitybanner/rot_nucleo_7301",
@@ -1815,6 +1824,7 @@
     "linkbutton_mellow/text_event_aprilfool",
     "linkbutton_mellow/text_event_senran",
     "loadingbg/bg_build_rot_30452",
+    "loadingbg/bg_build_rot_30857",
     "loadingbg/bg_build_rot_30878",
     "loadingbg/bg_build_rot_30879",
     "loadingbg/bg_build_rot_30880",
@@ -2335,11 +2345,12 @@
   "server_tables": "servidor/tablas",
   "rotations": "rotations",
   "mirror": "mirror",
+  "client_files": "client-files/assets",
   "built_for": {
     "rotation": "r06",
     "generation": "crono-2026-12",
     "activated_at": "2026-12-10",
     "resumed_at": "2026-12-12",
-    "built": "2026-12-08 06:58:18"
+    "built": "2026-12-12 17:01:21"
   }
 }

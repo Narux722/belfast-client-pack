@@ -1,17 +1,17 @@
 {
  "rotacion": "h01",
- "armado": "2026-12-08 13:59:14",
+ "armado": "2026-12-12 13:59:54",
  "paquetes": {
   "mainuibanner/temp10": {
-   "firma": "4b885f29b1f5f1397aeb778e391c8896",
-   "md5": "2718e6ea27bf71a9f93cb77fd689aeb8",
-   "tamaño": 184742,
+   "firma": "687a866269c1f7ad4c7fdb11a4163cc9",
+   "md5": "172184f7369cfcd7221e47cab22a5ea8",
+   "tamaño": 184584,
    "de": "_rot-pantalla"
   },
   "mainuibanner/temp1": {
-   "firma": "25347ca1358a34372474e14b7d4b9c94",
-   "md5": "4f4ca520b6063ea258e3f35585b677f2",
-   "tamaño": 145966,
+   "firma": "9e469039195697978004dcb83f7fd31a",
+   "md5": "405f5adfb8f8465bcf40b1d369193f39",
+   "tamaño": 144527,
    "de": "_rot-pantalla"
   }
  }
