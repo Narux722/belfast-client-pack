@@ -1,14 +1,14 @@
 {
-  "version": "v2026.12.4",
+  "version": "v2026.12.5",
   "client": "9.4.82",
   "apk": "9.4.3",
-  "belfast_commit": "655a0a59",
+  "belfast_commit": "e380cb35",
   "built_for": {
     "rotation": "r06",
     "generation": "crono-2026-12",
     "activated_at": "2026-12-10",
     "resumed_at": "2026-12-12",
-    "built": "2026-12-12 21:23:08"
+    "built": "2026-12-13 00:07:11"
   },
   "bundles": 1169,
   "bundles_mb": 427.1,
@@ -44,5 +44,5 @@
     "$pichash$45$7b6022c5c4af478a"
   ],
   "basic_download_group": "0392935a0303702384ce17bbfb047840",
-  "built": "2026-12-12 21:27:30"
+  "built": "2026-12-13 00:11:25"
 }

@@ -4,21 +4,21 @@ The bundles the local CDN of [Belfast Chronicle](https://github.com/Narux722/bel
 
 | | |
 |---|---|
-| Pack version | `v2026.12.4` |
+| Pack version | `v2026.12.5` |
 | Game client | EN 9.4.82 (APK 9.4.3) |
 | Bundles | 1,169 (427 MB) |
 | Rotations | 17 |
-| Built for | belfast `655a0a59`, rotation `r06` when built |
+| Built for | belfast `e380cb35`, rotation `r06` when built |
 
 ## Install
 
 From the folder that holds belfast's `data` folder, with the tag of the belfast release you run:
 
 ```
-git clone --depth 1 --branch v2026.12.4 https://github.com/Narux722/belfast-client-pack client-pack
+git clone --depth 1 --branch v2026.12.5 https://github.com/Narux722/belfast-client-pack client-pack
 ```
 
-It is about 1 GB to download and 2 GB on disk. The server finds `client-pack/local_cdn.json` by itself when the installation has no `data/EN/server/local_cdn.json` of its own. The whole procedure, from a PC with nothing to the game, is in [INSTALL-CLIENT.md](https://github.com/Narux722/belfast-chronicle/blob/v2026.12.4/INSTALL-CLIENT.md).
+It is about 1 GB to download and 2 GB on disk. The server finds `client-pack/local_cdn.json` by itself when the installation has no `data/EN/server/local_cdn.json` of its own. The whole procedure, from a PC with nothing to the game, is in [INSTALL-CLIENT.md](https://github.com/Narux722/belfast-chronicle/blob/v2026.12.5/INSTALL-CLIENT.md).
 
 ## What is in it
 
@@ -26,7 +26,7 @@ It is about 1 GB to download and 2 GB on disk. The server finds `client-pack/loc
 |---|---|
 | `bundles/` | the bundles served instead of the official ones, and the ones the official lists don't have |
 | `rotations/` | each rotation's own bundles and table rows; the server serves the running one |
-| `mirror/` | the pinned version's hash lists and the group file of the basic download; while in use, the local CDN also keeps here what it relays from the official CDN (git ignores it) |
+| `mirror/` | the pinned version's hash lists, the group file of the basic download and five Juustagram pictures the official CDN doesn't have (`pic/`); while in use, the local CDN also keeps here what it relays from the official CDN (git ignores it) |
 | `icons/` | the game's icons (25,373 files, 390 MB), as it ships them: the back-office's pictures, and a copy that stays when a later version of the game drops one |
 | `local_cdn.json` | the local CDN's configuration, paths relative to it |
 | `PACK.json`, `SHA256SUMS` | what was built and each file's sum |
