@@ -662,7 +662,6 @@
     "dorm3d/furniture/prefabs/pay_siriushostel/pre_db_sh_drink02": "bundles/dorm3d/furniture/prefabs/pay_siriushostel/pre_db_sh_drink02",
     "dorm3d/furniture/prefabs/pay_siriushostel/pre_db_sh_smalltool01": "bundles/dorm3d/furniture/prefabs/pay_siriushostel/pre_db_sh_smalltool01",
     "island/item/04/40020/prefab/pre_item_04_40020": "bundles/island/item/04/40020/prefab/pre_item_04_40020",
-    "item/yulei_hongchayumao": "bundles/item/yulei_hongchayumao",
     "linkbutton_mellow/event_senran": "bundles/linkbutton_mellow/event_senran",
     "linkbutton_mellow/text_event_aprilfool": "bundles/linkbutton_mellow/text_event_aprilfool",
     "linkbutton_mellow/text_event_senran": "bundles/linkbutton_mellow/text_event_senran",
@@ -718,7 +717,6 @@
     "loadingbg/bg_build_rot_5887": "bundles/loadingbg/bg_build_rot_5887",
     "loadingbg/bg_build_rot_5996": "bundles/loadingbg/bg_build_rot_5996",
     "loadingbg/bg_build_rot_6041": "bundles/loadingbg/bg_build_rot_6041",
-    "orbit/shebei_guanghuanmeihuali": "bundles/orbit/shebei_guanghuanmeihuali",
     "props/65010": "bundles/props/65010",
     "props/65011": "bundles/props/65011",
     "props/65014": "bundles/props/65014",
@@ -937,6 +935,7 @@
     "ui/bulvxieerspptpage": "bundles/ui/bulvxieerspptpage",
     "ui/cardtowergiftdeckcombat": "bundles/ui/cardtowergiftdeckcombat",
     "ui/cardtowergiftdeckui": "bundles/ui/cardtowergiftdeckui",
+    "ui/castlegameui": "bundles/ui/castlegameui",
     "ui/champagneteccatchuppage": "bundles/ui/champagneteccatchuppage",
     "ui/cheshireteccatchuppage": "bundles/ui/cheshireteccatchuppage",
     "ui/childishnessmainpage": "bundles/ui/childishnessmainpage",
@@ -1042,6 +1041,8 @@
     "ui/meixit2framepage": "bundles/ui/meixit2framepage",
     "ui/meixiv5framepage": "bundles/ui/meixiv5framepage",
     "ui/metalwingmainpage": "bundles/ui/metalwingmainpage",
+    "ui/minigameui/castlegameui_atlas": "bundles/ui/minigameui/castlegameui_atlas",
+    "ui/minigameui/gridgameui_atlas": "bundles/ui/minigameui/gridgameui_atlas",
     "ui/minigameui/racingminigameui_atlas": "bundles/ui/minigameui/racingminigameui_atlas",
     "ui/minigameui/sailboatgameui_atlas": "bundles/ui/minigameui/sailboatgameui_atlas",
     "ui/minigameui/touchcakegameui_atlas": "bundles/ui/minigameui/touchcakegameui_atlas",
@@ -2106,6 +2107,7 @@
     "ui/buildloginpage",
     "ui/bulvxieerspmainpage",
     "ui/bulvxieerspptpage",
+    "ui/castlegameui",
     "ui/champagneteccatchuppage",
     "ui/cheshireteccatchuppage",
     "ui/childishnessmainpage",
@@ -2209,6 +2211,8 @@
     "ui/meixit2framepage",
     "ui/meixiv5framepage",
     "ui/metalwingmainpage",
+    "ui/minigameui/castlegameui_atlas",
+    "ui/minigameui/gridgameui_atlas",
     "ui/minigameui/racingminigameui_atlas",
     "ui/minigameui/sailboatgameui_atlas",
     "ui/minigameui/touchcakegameui_atlas",
@@ -2372,6 +2376,6 @@
     "generation": "crono-2026-12",
     "activated_at": "2026-12-10",
     "resumed_at": "2026-12-12",
-    "built": "2026-12-13 08:28:54"
+    "built": "2026-12-15 19:58:27"
   }
 }
