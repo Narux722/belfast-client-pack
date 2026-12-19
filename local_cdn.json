@@ -49,6 +49,7 @@
     "activitybanner/rot_mapas_51033": "bundles/activitybanner/rot_mapas_51033",
     "activitybanner/rot_mapas_51101": "bundles/activitybanner/rot_mapas_51101",
     "activitybanner/rot_mapas_51141": "bundles/activitybanner/rot_mapas_51141",
+    "activitybanner/rot_mapas_51211": "bundles/activitybanner/rot_mapas_51211",
     "activitybanner/rot_mapas_51601": "bundles/activitybanner/rot_mapas_51601",
     "activitybanner/rot_mapas_5301": "bundles/activitybanner/rot_mapas_5301",
     "activitybanner/rot_mapas_5501": "bundles/activitybanner/rot_mapas_5501",
@@ -115,8 +116,8 @@
     "activitybanner/rot_nucleo_51201": "bundles/activitybanner/rot_nucleo_51201",
     "activitybanner/rot_nucleo_51301": "bundles/activitybanner/rot_nucleo_51301",
     "activitybanner/rot_nucleo_51402": "bundles/activitybanner/rot_nucleo_51402",
+    "activitybanner/rot_nucleo_51413": "bundles/activitybanner/rot_nucleo_51413",
     "activitybanner/rot_nucleo_51616": "bundles/activitybanner/rot_nucleo_51616",
-    "activitybanner/rot_nucleo_51695": "bundles/activitybanner/rot_nucleo_51695",
     "activitybanner/rot_nucleo_5984": "bundles/activitybanner/rot_nucleo_5984",
     "activitybanner/rot_nucleo_6025": "bundles/activitybanner/rot_nucleo_6025",
     "activitybanner/rot_nucleo_7301": "bundles/activitybanner/rot_nucleo_7301",
@@ -1242,6 +1243,7 @@
     "activitybanner/rot_mapas_51033",
     "activitybanner/rot_mapas_51101",
     "activitybanner/rot_mapas_51141",
+    "activitybanner/rot_mapas_51211",
     "activitybanner/rot_mapas_51601",
     "activitybanner/rot_mapas_5301",
     "activitybanner/rot_mapas_5501",
@@ -1308,8 +1310,8 @@
     "activitybanner/rot_nucleo_51201",
     "activitybanner/rot_nucleo_51301",
     "activitybanner/rot_nucleo_51402",
+    "activitybanner/rot_nucleo_51413",
     "activitybanner/rot_nucleo_51616",
-    "activitybanner/rot_nucleo_51695",
     "activitybanner/rot_nucleo_5984",
     "activitybanner/rot_nucleo_6025",
     "activitybanner/rot_nucleo_7301",
@@ -2372,10 +2374,10 @@
   "mirror": "mirror",
   "client_files": "icons",
   "built_for": {
-    "rotation": "r06",
+    "rotation": "r13",
     "generation": "crono-2026-12",
-    "activated_at": "2026-12-10",
-    "resumed_at": "2026-12-12",
-    "built": "2026-12-15 19:58:27"
+    "activated_at": "2026-12-16",
+    "resumed_at": "2026-12-16",
+    "built": "2026-12-19 02:46:39"
   }
 }

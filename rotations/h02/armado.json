@@ -1,29 +1,29 @@
 {
  "rotacion": "h02",
- "armado": "2026-12-12 14:00:05",
+ "armado": "2026-12-18 17:36:11",
  "paquetes": {
   "mainuibanner/temp10": {
-   "firma": "86f26936c15ca6387a37b6b9c71757fa",
-   "md5": "5e30d6aa60212d48533accdde2237677",
-   "tamaño": 183945,
+   "firma": "9d632ee093877a36c5cd3c075c9ee809",
+   "md5": "709ae666f7985c76af5bb439ba45ce40",
+   "tamaño": 182867,
    "de": "_rot-pantalla"
   },
   "mainuibanner/temp1": {
-   "firma": "d400f259f3ce2a86a231346eeb793026",
-   "md5": "ba8ee4dd627846c1d5bbdd8da0982a04",
-   "tamaño": 143909,
+   "firma": "215f5302a36ff5f1423cbc30e954d961",
+   "md5": "9083254a9f247cbb6b6dddb49ef6b8fe",
+   "tamaño": 146820,
    "de": "_rot-pantalla"
   },
   "mainuibanner/temp2": {
-   "firma": "aac209f15003a38f6a85f6ab33d81d47",
-   "md5": "04b5860b9c43e22e5a67da962c4df384",
-   "tamaño": 139024,
+   "firma": "ed8726ad2937c9a01db6bb6b26209bd5",
+   "md5": "30835d741ab2a5230dea9c0313d4165b",
+   "tamaño": 139383,
    "de": "_rot-pantalla"
   },
   "mainuibanner/temp3": {
-   "firma": "ca7123df40fd3c556546c72d1fe0a49d",
-   "md5": "dbe2113627e098f7c47f64a2fd9e6be3",
-   "tamaño": 137203,
+   "firma": "76026aecf0b7715bea8007c45aff06fb",
+   "md5": "452f189593d91c2d349db73ab92c5aee",
+   "tamaño": 140374,
    "de": "_rot-pantalla"
   }
  }

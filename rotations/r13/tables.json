@@ -104,22 +104,10 @@
    "param": [
     "scene core activity",
     {
-     "coreName": "BlackSunCoreActivityUI"
-    }
-   ],
-   "pic": "temp7",
-   "time": "always",
-   "type": 2
-  },
-  "9008": {
-   "id": 9008,
-   "param": [
-    "scene core activity",
-    {
      "coreName": "WindFogCorridorCoreActivityUI"
     }
    ],
-   "pic": "temp8",
+   "pic": "temp7",
    "time": "always",
    "type": 2
   }

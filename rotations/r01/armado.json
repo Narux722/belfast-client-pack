@@ -1,65 +1,65 @@
 {
  "rotacion": "r01",
- "armado": "2026-12-12 14:00:32",
+ "armado": "2026-12-18 17:36:31",
  "paquetes": {
   "mainuibanner/temp10": {
-   "firma": "e4fe8e09b05eb7ef6b487ddbfa3e36b4",
-   "md5": "61160892e23d36cda7101a8e0a54d066",
-   "tamaño": 185301,
+   "firma": "647675b48c3e495044893d916442c753",
+   "md5": "9ecefe0dc081b5d5907970669899f09d",
+   "tamaño": 184227,
    "de": "_rot-pantalla"
   },
   "mainuibanner/temp1": {
-   "firma": "04e71c829910303ff20d5b18bfc5fad9",
-   "md5": "9aeb127c42c0db2f574dcb6fb5d7cbaf",
-   "tamaño": 144812,
+   "firma": "1f30a1591591920ed15172d4567208f7",
+   "md5": "71a6d17b34e8d4e791fec324b4e43e9a",
+   "tamaño": 147730,
    "de": "_rot-pantalla"
   },
   "mainuibanner/temp2": {
-   "firma": "ef7b1f5722da36301fb966000fe163a4",
-   "md5": "38faf0bed08a20983eb294d6bd8856ec",
-   "tamaño": 142311,
+   "firma": "73d28562c37bc0db91be62674ee45c73",
+   "md5": "fc62e6b052e09436698ddabd2fea0b41",
+   "tamaño": 142658,
    "de": "_rot-pantalla"
   },
   "mainuibanner/temp3": {
-   "firma": "f5d1e6828837237c47b6f1fc6a5ac9c2",
-   "md5": "efd59b048a0be52b754afc4a483f8ca4",
-   "tamaño": 141901,
+   "firma": "e1e0968615056d7b70d4b3635348962d",
+   "md5": "c3ca5940d2aad1e0b0af79401e6d5595",
+   "tamaño": 145058,
    "de": "_rot-pantalla"
   },
   "mainuibanner/temp4": {
-   "firma": "88e3c78b6e6c6c3fdbd1d0921d2e34cd",
-   "md5": "8e5c5421cbf3479884ea140c0c3ddfa6",
-   "tamaño": 144700,
+   "firma": "8e45635991c8b4ebd5fd855c93711052",
+   "md5": "77d45441a6f42cb3657f2dd4b711410d",
+   "tamaño": 145809,
    "de": "_rot-pantalla"
   },
   "mainuibanner/temp5": {
-   "firma": "9634179c09d14a2847f5cbef31b32a9f",
-   "md5": "66d1486d9da0c9c2750e01ef7ba235fa",
-   "tamaño": 146707,
+   "firma": "4111f63e3ef1e07f6b8c076a454bb595",
+   "md5": "31ad5750c2addde1663949f6814da7ea",
+   "tamaño": 143240,
    "de": "_rot-pantalla"
   },
   "mainuibanner/temp6": {
-   "firma": "1cfba6cddec8c85e8cbdbbf58a34148a",
-   "md5": "2aa9890bcb0898cc7c288d47b624633c",
-   "tamaño": 148279,
+   "firma": "130c40fbbdd5fc0caba3f97c07205d58",
+   "md5": "e27f620c5034edb6de093907a32850a8",
+   "tamaño": 141786,
    "de": "_rot-pantalla"
   },
   "mainuibanner/temp7": {
-   "firma": "a0d82fcd6dde3b1658988e372529b36b",
-   "md5": "bc559839f448fa8141fda362c52e8cef",
-   "tamaño": 146690,
+   "firma": "91f9e4850b749addba499bf4e2064be6",
+   "md5": "397795d02172042b82880ea72ccc9e71",
+   "tamaño": 141371,
    "de": "_rot-pantalla"
   },
   "mainuibanner/temp8": {
-   "firma": "d8fc7f16785d095027a817a87e3627d2",
-   "md5": "6234544d53b0f06b4587ef63da57b218",
-   "tamaño": 131538,
+   "firma": "f231e416340cec69cd57b57677d71d1b",
+   "md5": "f8466baad62dfbf6f1d495ae4864f4b8",
+   "tamaño": 139792,
    "de": "_rot-pantalla"
   },
   "mainuibanner/temp9": {
-   "firma": "31ed1f821d278627e04b07a2fe3de76f",
-   "md5": "db2b3d4b43a74c651320043f3d913669",
-   "tamaño": 149739,
+   "firma": "6cc31d4f282abb8a2db89a05abc87dcc",
+   "md5": "56be6ee21bb0640e52d8c7132976e864",
+   "tamaño": 131457,
    "de": "_rot-pantalla"
   },
   "ui/activityuipage/royalfortunepage_atlas": {

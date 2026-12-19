@@ -1,53 +1,53 @@
 {
  "rotacion": "r04",
- "armado": "2026-12-12 14:01:04",
+ "armado": "2026-12-18 17:36:52",
  "paquetes": {
   "mainuibanner/temp10": {
-   "firma": "085bb9b357f23f0d3efb19673111e1dc",
-   "md5": "8e6a38e40d1ddf278561a8996f834b3a",
-   "tamaño": 184704,
+   "firma": "86def2125f60f3dc6aff55dfcef473fd",
+   "md5": "38f3e4bfaca5b01d390d3b86b2df070b",
+   "tamaño": 183630,
    "de": "_rot-pantalla"
   },
   "mainuibanner/temp1": {
-   "firma": "7bee28c9eea8bb83c92239f5bae7a7f7",
-   "md5": "098cdc3a9e1631a21a56e436cfe112ee",
-   "tamaño": 144750,
+   "firma": "701ca2a6638a46d75baec393dbdb1565",
+   "md5": "a2929df00ff2c6d4ca40c03ce35ce746",
+   "tamaño": 147650,
    "de": "_rot-pantalla"
   },
   "mainuibanner/temp2": {
-   "firma": "469d8a7f2ff0f6a464006382a9251c5f",
-   "md5": "4f9e2ed99c0fa97c9ee7ae28b74b6b18",
-   "tamaño": 141982,
+   "firma": "49ee4b402acc99f56e2ac92f50729b88",
+   "md5": "9e0d948f0c869abfbf9b6607b971b93e",
+   "tamaño": 142312,
    "de": "_rot-pantalla"
   },
   "mainuibanner/temp3": {
-   "firma": "e2c066b918cf09e1d713990151d089fd",
-   "md5": "e7a0c1cb2faaabde1ab11bfabb4d45d3",
-   "tamaño": 141796,
+   "firma": "cf6927ead54697ea836e0c46696d3ba5",
+   "md5": "3700d2f8a0306ada463a6611a428d459",
+   "tamaño": 144956,
    "de": "_rot-pantalla"
   },
   "mainuibanner/temp4": {
-   "firma": "5af5f699440e975cc2a9835ee1b55585",
-   "md5": "bf82d1da9ddd42f2aa112b68dd1c19a2",
-   "tamaño": 144211,
+   "firma": "971b3dc60293c4292bdbe368666f7619",
+   "md5": "200c36f366333265593b44187f5a860e",
+   "tamaño": 145302,
    "de": "_rot-pantalla"
   },
   "mainuibanner/temp5": {
-   "firma": "17753d25afdebdc9e99410799ebdd5ff",
-   "md5": "4abd022bcb73a27b9c028a88d1456b65",
-   "tamaño": 146968,
+   "firma": "baae236c5734ca9a2249a8bd9325fccd",
+   "md5": "ba457463724743b32e9e930c4e619f6e",
+   "tamaño": 143494,
    "de": "_rot-pantalla"
   },
   "mainuibanner/temp6": {
-   "firma": "b20a3fa0586ba11065b76f8c407540a6",
-   "md5": "bd0019dceae8c24a40460b0b291ee41d",
-   "tamaño": 147287,
+   "firma": "831376ff85c82789dce804686ff60f66",
+   "md5": "4c5c7200c570c730ce50be3d5dd4b2ac",
+   "tamaño": 140833,
    "de": "_rot-pantalla"
   },
   "mainuibanner/temp7": {
-   "firma": "62a0d97bdf2a664fac578b44768434b3",
-   "md5": "cdaa1f9a8cc9864672e004c33da554fd",
-   "tamaño": 146866,
+   "firma": "88c45f9b845d9f731175bd7d45e75169",
+   "md5": "ea438aaa299064fbea961a2ffe019a78",
+   "tamaño": 141562,
    "de": "_rot-pantalla"
   },
   "ui/activityuipage/collectioneventptpage_atlas": {

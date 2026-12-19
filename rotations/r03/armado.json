@@ -1,53 +1,53 @@
 {
  "rotacion": "r03",
- "armado": "2026-12-12 14:00:55",
+ "armado": "2026-12-18 17:36:45",
  "paquetes": {
   "mainuibanner/temp10": {
-   "firma": "23985b22a24b7a815716389b91a6d51b",
-   "md5": "9a39262b4f0a6462b8d7b6407025251f",
-   "tamaño": 185230,
+   "firma": "a79f2e9a94827d525e63277251c04317",
+   "md5": "ab4262612f4ec4bf1941acda63ece1cb",
+   "tamaño": 184147,
    "de": "_rot-pantalla"
   },
   "mainuibanner/temp1": {
-   "firma": "59a079f8f26b0e66f0c7027c7fb84a9e",
-   "md5": "1a347e6e0ca5462679fb57f27aafa55e",
-   "tamaño": 144603,
+   "firma": "7ce51c735e694765dec39adde85f7a62",
+   "md5": "2351fc55eb50c655fff249d1f8011eae",
+   "tamaño": 147523,
    "de": "_rot-pantalla"
   },
   "mainuibanner/temp2": {
-   "firma": "ab23c8ee035c46a0443a557bdcf0dd5b",
-   "md5": "e7b6f09a07a1b3f4951a00bf5414d114",
-   "tamaño": 140974,
+   "firma": "67b908494460dfc4d08aef39a2fb7279",
+   "md5": "c8bb9354dd10cbee7c1489fa37eba22e",
+   "tamaño": 141315,
    "de": "_rot-pantalla"
   },
   "mainuibanner/temp3": {
-   "firma": "ce44b1e340345635d3926a3c7f9eb575",
-   "md5": "7ff3ee3a6bf75db41e05516386d3e66f",
-   "tamaño": 140224,
+   "firma": "1c617931cb9fd75484cacf64ebb0e146",
+   "md5": "bb48257fd7fdc53abd5d147a92bddf7e",
+   "tamaño": 143410,
    "de": "_rot-pantalla"
   },
   "mainuibanner/temp4": {
-   "firma": "5ee84d94a56ba04c0687276bee58604d",
-   "md5": "d5cfe94d3aa21df33d6d4ec2f0cf8f94",
-   "tamaño": 144650,
+   "firma": "13d5fb8e9d30ec3f97419f9da9f08494",
+   "md5": "be1a2258eed64111a90f2224087ccbb7",
+   "tamaño": 145746,
    "de": "_rot-pantalla"
   },
   "mainuibanner/temp5": {
-   "firma": "c2f52558d309b332201bd358f8ba5435",
-   "md5": "5737ff2e2f3319ef523a33b4881ed25a",
-   "tamaño": 146722,
+   "firma": "c2b74026f02cc9bbc2dc9ade6d5de57b",
+   "md5": "4414bcf7ece029ab33bf5f3e9698bebe",
+   "tamaño": 143259,
    "de": "_rot-pantalla"
   },
   "mainuibanner/temp6": {
-   "firma": "ee2395018666f2dc2c6467065acf40e1",
-   "md5": "2790bdc8c01df5a713b1213d459b85e1",
-   "tamaño": 146873,
+   "firma": "01741809ca80f50a14c4825e3e7bce1d",
+   "md5": "9a6ab2b224462abb8d4836e73e005bd1",
+   "tamaño": 140346,
    "de": "_rot-pantalla"
   },
   "mainuibanner/temp7": {
-   "firma": "7060c4b7995ae47bd06e2e3179457517",
-   "md5": "787b39c6ee33fd54fd4eca5c8755be9a",
-   "tamaño": 146067,
+   "firma": "cef020fe5991c8477e2264c3b7618703",
+   "md5": "7f34d789ad1f7298c2b31302756e7e01",
+   "tamaño": 140747,
    "de": "_rot-pantalla"
   },
   "bg/bg_worldcruise_1": {
