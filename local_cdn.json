@@ -83,6 +83,7 @@
     "activitybanner/rot_nucleo_1000001": "bundles/activitybanner/rot_nucleo_1000001",
     "activitybanner/rot_nucleo_1000021": "bundles/activitybanner/rot_nucleo_1000021",
     "activitybanner/rot_nucleo_1000041": "bundles/activitybanner/rot_nucleo_1000041",
+    "activitybanner/rot_nucleo_1000061": "bundles/activitybanner/rot_nucleo_1000061",
     "activitybanner/rot_nucleo_1000081": "bundles/activitybanner/rot_nucleo_1000081",
     "activitybanner/rot_nucleo_1000101": "bundles/activitybanner/rot_nucleo_1000101",
     "activitybanner/rot_nucleo_1000121": "bundles/activitybanner/rot_nucleo_1000121",
@@ -96,6 +97,7 @@
     "activitybanner/rot_nucleo_50264": "bundles/activitybanner/rot_nucleo_50264",
     "activitybanner/rot_nucleo_50266": "bundles/activitybanner/rot_nucleo_50266",
     "activitybanner/rot_nucleo_50290": "bundles/activitybanner/rot_nucleo_50290",
+    "activitybanner/rot_nucleo_50298": "bundles/activitybanner/rot_nucleo_50298",
     "activitybanner/rot_nucleo_50341": "bundles/activitybanner/rot_nucleo_50341",
     "activitybanner/rot_nucleo_50351": "bundles/activitybanner/rot_nucleo_50351",
     "activitybanner/rot_nucleo_50404": "bundles/activitybanner/rot_nucleo_50404",
@@ -1277,6 +1279,7 @@
     "activitybanner/rot_nucleo_1000001",
     "activitybanner/rot_nucleo_1000021",
     "activitybanner/rot_nucleo_1000041",
+    "activitybanner/rot_nucleo_1000061",
     "activitybanner/rot_nucleo_1000081",
     "activitybanner/rot_nucleo_1000101",
     "activitybanner/rot_nucleo_1000121",
@@ -1290,6 +1293,7 @@
     "activitybanner/rot_nucleo_50264",
     "activitybanner/rot_nucleo_50266",
     "activitybanner/rot_nucleo_50290",
+    "activitybanner/rot_nucleo_50298",
     "activitybanner/rot_nucleo_50341",
     "activitybanner/rot_nucleo_50351",
     "activitybanner/rot_nucleo_50404",
@@ -2378,6 +2382,6 @@
     "generation": "crono-2026-12",
     "activated_at": "2026-12-16",
     "resumed_at": "2026-12-16",
-    "built": "2026-12-19 02:46:39"
+    "built": "2026-12-20 12:17:03"
   }
 }

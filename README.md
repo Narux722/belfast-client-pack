@@ -4,21 +4,21 @@ The bundles the local CDN of [Belfast Chronicle](https://github.com/Narux722/bel
 
 | | |
 |---|---|
-| Pack version | `v2026.12.8` |
+| Pack version | `v2026.12.9` |
 | Game client | EN 9.4.85 (APK 9.4.3) |
-| Bundles | 1,192 (468 MB) |
+| Bundles | 1,194 (468 MB) |
 | Rotations | 18 |
-| Built for | belfast `51536075`, rotation `r13` when built |
+| Built for | belfast `7bf5037c`, rotation `r13` when built |
 
 ## Install
 
 From the folder that holds belfast's `data` folder, with the tag of the belfast release you run:
 
 ```
-git clone --depth 1 --branch v2026.12.8 https://github.com/Narux722/belfast-client-pack client-pack
+git clone --depth 1 --branch v2026.12.9 https://github.com/Narux722/belfast-client-pack client-pack
 ```
 
-It is about 1 GB to download and 2 GB on disk. The server finds `client-pack/local_cdn.json` by itself when the installation has no `data/EN/server/local_cdn.json` of its own. The whole procedure, from a PC with nothing to the game, is in [INSTALL-CLIENT.md](https://github.com/Narux722/belfast-chronicle/blob/v2026.12.8/INSTALL-CLIENT.md).
+It is about 1 GB to download and 2 GB on disk. The server finds `client-pack/local_cdn.json` by itself when the installation has no `data/EN/server/local_cdn.json` of its own. The whole procedure, from a PC with nothing to the game, is in [INSTALL-CLIENT.md](https://github.com/Narux722/belfast-chronicle/blob/v2026.12.9/INSTALL-CLIENT.md).
 
 ## What is in it
 
