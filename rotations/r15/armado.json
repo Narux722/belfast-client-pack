@@ -1,0 +1,138 @@
+{
+ "rotacion": "r15",
+ "armado": "2026-12-25 23:27:01",
+ "paquetes": {
+  "mainuibanner/temp10": {
+   "firma": "8c37d76ba0b62d3222ca9ea600ac023f",
+   "md5": "5995d75af7109d922d5b738d2afddbd0",
+   "tamaño": 181855,
+   "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp1": {
+   "firma": "bba5015fdb1f8c9442772b32f17b306f",
+   "md5": "5fd5e505b4a1d3f94a421a2ed01f8e97",
+   "tamaño": 143429,
+   "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp2": {
+   "firma": "6aa62c3e7edefe923033eee9366396b2",
+   "md5": "ed1429953ac6c45ea9fb5d147a03dc11",
+   "tamaño": 139823,
+   "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp3": {
+   "firma": "30b27509668d16659e5ddf3ad2322968",
+   "md5": "0147f3dc76068b915dad553491dba4ce",
+   "tamaño": 144239,
+   "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp4": {
+   "firma": "16abe4e10e5a54d468b52091a00a534a",
+   "md5": "7588bd5d214d3ce44c07deed31911525",
+   "tamaño": 145595,
+   "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp5": {
+   "firma": "aa8c292a739fd89e529a3d25838d81fb",
+   "md5": "17c31d8a97b94b1cbc497637517cd042",
+   "tamaño": 143490,
+   "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp6": {
+   "firma": "425942fb4b6e31c4c59fd76f664883b7",
+   "md5": "ee955d4e860e0e573cb8244626b4a0a2",
+   "tamaño": 141171,
+   "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp7": {
+   "firma": "ab5681ea3ccae7b516fc476fb0322571",
+   "md5": "f03f27fa74ed317f6dddee19de64987f",
+   "tamaño": 141080,
+   "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp8": {
+   "firma": "debac6b66f9ed5807c3fe18abe140944",
+   "md5": "09d366cb9e466fe82175e82447241cd2",
+   "tamaño": 137082,
+   "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp9": {
+   "firma": "6d47411f1848f887ff44792e9e523ac1",
+   "md5": "2bf4ef4b2cf306d7f69e0e424dec08d3",
+   "tamaño": 143979,
+   "de": "_rot-pantalla"
+  },
+  "ui/activityuipage/newserverloginpage_atlas": {
+   "firma": "002178c3d7f2d422efc7a77619a5bd43",
+   "md5": "2383314c999e39ec4eb7bdc0f302960b",
+   "tamaño": 795558,
+   "de": "_rot-variantes"
+  },
+  "ui/prayhomepage_atlas": {
+   "firma": "aeb03c68a90b102cd74052aeafb77623",
+   "md5": "7063284adf5d17c856d45c88db006b52",
+   "tamaño": 530987,
+   "de": "_rot-variantes"
+  },
+  "ui/activityuipage/roseptpage_atlas": {
+   "firma": "d96d8227cc3770c605f20dd673ea00ae",
+   "md5": "5072a7a8f71c66c08992573578262e20",
+   "tamaño": 1346171,
+   "de": "_rot-variantes"
+  },
+  "ui/activityuipage/trinidadmainpage_atlas": {
+   "firma": "fb585e5ab47726b043b479eda02269f0",
+   "md5": "fb3f31f5d7e6ac1dd57a4acfd8635421",
+   "tamaño": 1907100,
+   "de": "_rot-variantes"
+  },
+  "ui/activityuipage/hmsframepage_atlas": {
+   "firma": "45a40acdfc519136dea69e610bb94239",
+   "md5": "27b8decbb373f277a7c47300c5cdcef3",
+   "tamaño": 1307127,
+   "de": "_rot-variantes"
+  },
+  "ui/expeditionskinrepage": {
+   "firma": "fabba54c1e6bc124202b255f4fd9b16b",
+   "md5": "e3cb5d6941ecbd6353a57058a88d6734",
+   "tamaño": 983494,
+   "de": "_rot-variantes"
+  },
+  "ui/activityuipage/urextrafalgarpage_atlas": {
+   "firma": "1c3f7979e3fb71b75991e63616d20378",
+   "md5": "a5e25824d1d3713b569b08658f91ab6c",
+   "tamaño": 1442992,
+   "de": "_rot-variantes"
+  },
+  "mainuibanner/temp1044": {
+   "firma": "917d5552861b4381ca4494972a61ddd6",
+   "md5": "4bde56766e05cb3464c54c9fc978cdfa",
+   "tamaño": 184775,
+   "de": "_rot-variantes"
+  },
+  "ui/praybuildsuccesspage_atlas": {
+   "firma": "5d4e8897c9bd9d645aea1bcb2d909742",
+   "md5": "03e72cd2abd886deead2141aedd1cdaa",
+   "tamaño": 1679718,
+   "de": "_rot-variantes"
+  },
+  "loadingbg/bg_build_1": {
+   "firma": "2e0d19c68b3de7f6bb7e4a313ba99b1e",
+   "md5": "590a45038e32f93a8f884e64707a1b94",
+   "tamaño": 473989,
+   "de": "_rot-variantes"
+  },
+  "loadingbg/bg_build_2": {
+   "firma": "2e4e996d2a11b9ab9c606ecb2e09008d",
+   "md5": "7967d2e9f7ecc6ed80e87f6d3001ebd6",
+   "tamaño": 477544,
+   "de": "_rot-variantes"
+  },
+  "loadingbg/bg_build_3": {
+   "firma": "f645bcdbc7fd2fca181af6fbe6e68a17",
+   "md5": "5f6c05e4943e769d521a5be1d99853d6",
+   "tamaño": 473511,
+   "de": "_rot-variantes"
+  }
+ }
+}

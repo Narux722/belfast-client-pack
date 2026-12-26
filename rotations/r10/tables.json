@@ -30,9 +30,9 @@
   "9001": {
    "id": 9001,
    "param": [
-    "scene core activity",
+    "scene activity",
     {
-     "coreName": "TianYuTianYuanCoreActivityReUI"
+     "id": 50222
     }
    ],
    "pic": "temp1",
@@ -42,9 +42,9 @@
   "9002": {
    "id": 9002,
    "param": [
-    "scene core activity",
+    "scene activity",
     {
-     "coreName": "SecretsAbyssCoreActivityReUI"
+     "id": 5101
     }
    ],
    "pic": "temp2",
@@ -54,9 +54,9 @@
   "9003": {
    "id": 9003,
    "param": [
-    "scene core activity",
+    "scene activity",
     {
-     "coreName": "SailingShip3CoreActivityUI"
+     "id": 5051
     }
    ],
    "pic": "temp3",
@@ -66,9 +66,9 @@
   "9004": {
    "id": 9004,
    "param": [
-    "scene core activity",
+    "scene activity",
     {
-     "coreName": "DALCoreActivityUI"
+     "id": 5017
     }
    ],
    "pic": "temp4",
@@ -78,14 +78,64 @@
   "9005": {
    "id": 9005,
    "param": [
-    "scene core activity",
+    "scene activity",
     {
-     "coreName": "AEBCSCoreActivityUI"
+     "id": 5105
     }
    ],
    "pic": "temp5",
    "time": "always",
    "type": 2
+  },
+  "9006": {
+   "id": 9006,
+   "param": [
+    "scene activity",
+    {
+     "id": 5020
+    }
+   ],
+   "pic": "temp6",
+   "time": "always",
+   "type": 2
+  },
+  "9007": {
+   "id": 9007,
+   "param": [
+    "scene activity",
+    {
+     "id": 5053
+    }
+   ],
+   "pic": "temp7",
+   "time": "always",
+   "type": 2
+  },
+  "9008": {
+   "id": 9008,
+   "param": [
+    "scene activity",
+    {
+     "id": 5023
+    }
+   ],
+   "pic": "temp8",
+   "time": "always",
+   "type": 2
+  }
+ },
+ "activity_link_button": {
+  "100": {
+   "param": [
+    "senrankagura medal"
+   ],
+   "pic": "event_r10_medal"
+  },
+  "101": {
+   "param": [
+    "senrankagura train"
+   ],
+   "pic": "event_r10_dojo"
   }
  }
 }

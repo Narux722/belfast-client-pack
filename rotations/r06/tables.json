@@ -32,7 +32,7 @@
    "param": [
     "scene activity",
     {
-     "id": 51033
+     "id": 4401
     }
    ],
    "pic": "temp1",
@@ -42,9 +42,9 @@
   "9002": {
    "id": 9002,
    "param": [
-    "scene core activity",
+    "scene activity",
     {
-     "coreName": "ActivityRemasterCoreActivityAdaptUI"
+     "id": 4191
     }
    ],
    "pic": "temp2",
@@ -56,7 +56,7 @@
    "param": [
     "scene activity",
     {
-     "id": 5505
+     "id": 4320
     }
    ],
    "pic": "temp3",
@@ -68,7 +68,7 @@
    "param": [
     "scene activity",
     {
-     "id": 5402
+     "id": 4265
     }
    ],
    "pic": "temp4",
@@ -80,7 +80,7 @@
    "param": [
     "scene activity",
     {
-     "id": 5362
+     "id": 4286
     }
    ],
    "pic": "temp5",
@@ -92,10 +92,47 @@
    "param": [
     "scene activity",
     {
-     "id": 5415
+     "id": 4225
     }
    ],
    "pic": "temp6",
+   "time": "always",
+   "type": 2
+  },
+  "9007": {
+   "id": 9007,
+   "param": [
+    "act boss battle",
+    {
+     "bossActID": 4435,
+     "showAni": true
+    }
+   ],
+   "pic": "temp7",
+   "time": "always",
+   "type": 2
+  },
+  "9008": {
+   "id": 9008,
+   "param": [
+    "scene activity",
+    {
+     "id": 4261
+    }
+   ],
+   "pic": "temp8",
+   "time": "always",
+   "type": 2
+  },
+  "9009": {
+   "id": 9009,
+   "param": [
+    "scene activity",
+    {
+     "id": 4340
+    }
+   ],
+   "pic": "temp9",
    "time": "always",
    "type": 2
   }

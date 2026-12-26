@@ -1,0 +1,141 @@
+{
+ "activity_banner": {
+  "1": {
+   "time": "stop"
+  },
+  "2": {
+   "time": "stop"
+  },
+  "3": {
+   "time": "stop"
+  },
+  "4": {
+   "time": "stop"
+  },
+  "5": {
+   "time": "stop"
+  },
+  "6": {
+   "time": "stop"
+  },
+  "7": {
+   "time": "stop"
+  },
+  "8": {
+   "time": "stop"
+  },
+  "9": {
+   "time": "stop"
+  },
+  "9001": {
+   "id": 9001,
+   "param": [
+    "scene core activity",
+    {
+     "coreName": "ShadowCityCoreActivityUI"
+    }
+   ],
+   "pic": "temp1",
+   "time": "always",
+   "type": 2
+  },
+  "9002": {
+   "id": 9002,
+   "param": [
+    "scene core activity",
+    {
+     "coreName": "StarsCityCoreActivityUI"
+    }
+   ],
+   "pic": "temp2",
+   "time": "always",
+   "type": 2
+  },
+  "9003": {
+   "id": 9003,
+   "param": [
+    "scene core activity",
+    {
+     "coreName": "WindFogCorridorCoreActivityUI"
+    }
+   ],
+   "pic": "temp3",
+   "time": "always",
+   "type": 2
+  },
+  "9004": {
+   "id": 9004,
+   "param": [
+    "scene core activity",
+    {
+     "coreName": "BlackFriday2026CoreActivityUI"
+    }
+   ],
+   "pic": "temp4",
+   "time": "always",
+   "type": 2
+  },
+  "9005": {
+   "id": 9005,
+   "param": [
+    "scene core activity",
+    {
+     "coreName": "VeritasAcademyCoreActivityUI"
+    }
+   ],
+   "pic": "temp5",
+   "time": "always",
+   "type": 2
+  },
+  "9006": {
+   "id": 9006,
+   "param": [
+    "scene core activity",
+    {
+     "coreName": "TwoPointFiveCoreActivityUI"
+    }
+   ],
+   "pic": "temp6",
+   "time": "always",
+   "type": 2
+  },
+  "9007": {
+   "id": 9007,
+   "param": [
+    "scene activity",
+    {
+     "id": 51119
+    }
+   ],
+   "pic": "temp7",
+   "time": "always",
+   "type": 2
+  },
+  "9008": {
+   "id": 9008,
+   "param": [
+    "scene core activity",
+    {
+     "coreName": "WindFogCorridorCoreActivityUI"
+    }
+   ],
+   "pic": "temp8",
+   "time": "always",
+   "type": 2
+  }
+ },
+ "activity_link_button": {
+  "110": {
+   "pic": "event_r19_hurricane"
+  },
+  "116": {
+   "pic": "event_r19_magic"
+  },
+  "121": {
+   "pic": "event_r19_veritas"
+  },
+  "135": {
+   "time": "stop"
+  }
+ }
+}

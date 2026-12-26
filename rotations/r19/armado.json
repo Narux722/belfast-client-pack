@@ -1,0 +1,78 @@
+{
+ "rotacion": "r19",
+ "armado": "2026-12-25 23:27:43",
+ "paquetes": {
+  "mainuibanner/temp10": {
+   "firma": "a59780e0802f2b71eece14bd54c902cb",
+   "md5": "0c34d9e2ea11a3053d1616c09d1a12f6",
+   "tamaño": 183242,
+   "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp1": {
+   "firma": "086efeb7b6f43ef2219a9fb1d5300349",
+   "md5": "0c2ff115f81b7763c9e92344edcc7a9b",
+   "tamaño": 144914,
+   "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp2": {
+   "firma": "08a2e388fdf1e34178c5e5cee0cb78ca",
+   "md5": "f3b5b246d03b6230364c36ed27b930ff",
+   "tamaño": 141766,
+   "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp3": {
+   "firma": "b99e8992de7bccdc98dc021dd7833dc0",
+   "md5": "28f29a6162e9ea5592193f77dc4fbe36",
+   "tamaño": 142838,
+   "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp4": {
+   "firma": "62a2749c2e79358fc8354bd06e19f5d7",
+   "md5": "ad952a707af96a70bce23aa48bcb099b",
+   "tamaño": 145114,
+   "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp5": {
+   "firma": "a4b59bcaa07de2ab0c1b4701c3a921bb",
+   "md5": "a1703d5760034e5a1697f2e9b4f6d533",
+   "tamaño": 141439,
+   "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp6": {
+   "firma": "543701673c6ec1a0cf873e950cfd433a",
+   "md5": "de66e076dc73930e1d8f5670760eccf0",
+   "tamaño": 140519,
+   "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp7": {
+   "firma": "9244227b63b5e5a0d7084397ee5f1258",
+   "md5": "6fe45c57b00a4efbaf159107b5d84a42",
+   "tamaño": 140484,
+   "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp8": {
+   "firma": "d9535082f82a8f91ed89493885247c61",
+   "md5": "fe3bea153ecbbd44c3a551cc66e56670",
+   "tamaño": 139986,
+   "de": "_rot-pantalla"
+  },
+  "ui/activityuipage/anniversaryussevenloginpage_atlas": {
+   "firma": "4da0ecfdfe506de332a57499cc0ebe69",
+   "md5": "0ab64af423d2475ade1b248809dbc5ce",
+   "tamaño": 402985,
+   "de": "_rot-variantes"
+  },
+  "ui/prayhomepage_atlas": {
+   "firma": "d32233a5f1abdf2b2543bf6f3fc6d2e5",
+   "md5": "8f61d1cd1017c4b3440a4db0b51db864",
+   "tamaño": 530922,
+   "de": "_rot-variantes"
+  },
+  "ui/praybuildsuccesspage_atlas": {
+   "firma": "15c1cb4b4dbcc45433db2f415db219df",
+   "md5": "f5e39067f18b495a6f58bd68aac99903",
+   "tamaño": 1679701,
+   "de": "_rot-variantes"
+  }
+ }
+}

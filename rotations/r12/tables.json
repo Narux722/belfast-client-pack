@@ -30,9 +30,9 @@
   "9001": {
    "id": 9001,
    "param": [
-    "scene core activity",
+    "scene activity",
     {
-     "coreName": "GeZiURCoreActivityUI"
+     "id": 51033
     }
    ],
    "pic": "temp1",
@@ -44,7 +44,7 @@
    "param": [
     "scene core activity",
     {
-     "coreName": "DOACoreActivityUI"
+     "coreName": "ActivityRemasterCoreActivityAdaptUI"
     }
    ],
    "pic": "temp2",
@@ -54,9 +54,9 @@
   "9003": {
    "id": 9003,
    "param": [
-    "scene core activity",
+    "scene activity",
     {
-     "coreName": "DreamTourCoreActivityUI"
+     "id": 5505
     }
    ],
    "pic": "temp3",
@@ -66,9 +66,9 @@
   "9004": {
    "id": 9004,
    "param": [
-    "scene core activity",
+    "scene activity",
     {
-     "coreName": "NieRAutomataCoreActivityUI"
+     "id": 5402
     }
    ],
    "pic": "temp4",
@@ -78,9 +78,9 @@
   "9005": {
    "id": 9005,
    "param": [
-    "scene core activity",
+    "scene activity",
     {
-     "coreName": "EscapeManorCoreActivityUI"
+     "id": 5362
     }
    ],
    "pic": "temp5",
@@ -92,7 +92,7 @@
    "param": [
     "scene activity",
     {
-     "id": 51013
+     "id": 5511
     }
    ],
    "pic": "temp6",
@@ -102,12 +102,36 @@
   "9007": {
    "id": 9007,
    "param": [
-    "scene core activity",
+    "scene activity",
     {
-     "coreName": "AnniversaryNineCoreActivityUI"
+     "id": 5364
     }
    ],
    "pic": "temp7",
+   "time": "always",
+   "type": 2
+  },
+  "9008": {
+   "id": 9008,
+   "param": [
+    "scene activity",
+    {
+     "id": 5415
+    }
+   ],
+   "pic": "temp8",
+   "time": "always",
+   "type": 2
+  },
+  "9009": {
+   "id": 9009,
+   "param": [
+    "scene activity",
+    {
+     "id": 5537
+    }
+   ],
+   "pic": "temp9",
    "time": "always",
    "type": 2
   }

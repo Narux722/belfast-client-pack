@@ -1,0 +1,78 @@
+{
+ "rotacion": "r17",
+ "armado": "2026-12-25 23:27:23",
+ "paquetes": {
+  "mainuibanner/temp10": {
+   "firma": "98229d0b3768480c567a0773f82199c3",
+   "md5": "2fdcea8e8e5db700e9d352964d0a8d63",
+   "tamaño": 179446,
+   "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp1": {
+   "firma": "1d0e2355d529c33f0d77aef46340f5fc",
+   "md5": "2d579b29c3f5368b80f1d7e1ebfa91b1",
+   "tamaño": 144974,
+   "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp2": {
+   "firma": "d1ac3090b7870601fef2ecb158b751d3",
+   "md5": "792ec345974d480b9e18586dec349f49",
+   "tamaño": 142517,
+   "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp3": {
+   "firma": "6079c3af1ea945e0af2445abee0819b5",
+   "md5": "a7f3ca8f9d626d2f4ab17edce50c86ff",
+   "tamaño": 139285,
+   "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp4": {
+   "firma": "3ff737ffd6d78dd054b66a29c179a79e",
+   "md5": "00720c41a1c2842ce9c7acb3c0299a0d",
+   "tamaño": 145334,
+   "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp5": {
+   "firma": "9637695884386f98c988b6e851176ee5",
+   "md5": "9a21fd1e5b0b3453a1a93314bc107a59",
+   "tamaño": 136978,
+   "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp6": {
+   "firma": "45d7caf833d4c9399344f85d9f9edae4",
+   "md5": "67d44ac4f03bfd237cea35c2e0e412ce",
+   "tamaño": 141310,
+   "de": "_rot-pantalla"
+  },
+  "ui/winterfestival2025shrineui": {
+   "firma": "988b71ab2c7c6837169d6bc2ed68bfc3",
+   "md5": "c715b9049f449c7a3e69feaa9a0694cb",
+   "tamaño": 48092,
+   "de": "_rot-variantes"
+  },
+  "ui/winterfestival2025shrineui_atlas": {
+   "firma": "aee372a7db88ee2b0d0242b04b06742d",
+   "md5": "1096232f0815b8f8855227081f04adc3",
+   "tamaño": 3845667,
+   "de": "_rot-variantes"
+  },
+  "ui/winterfestival2025shrineselectshipui": {
+   "firma": "8c00e90b58deacfb13408a92a1be1206",
+   "md5": "74fb1136b45c8d0c8b9495ac42677344",
+   "tamaño": 9908,
+   "de": "_rot-variantes"
+  },
+  "ui/winterfestival2025shrineshipwordui": {
+   "firma": "a2505ded5904909df386220d9dbb2451",
+   "md5": "6e367c4e2d6f14e406323e213e9d1559",
+   "tamaño": 4666,
+   "de": "_rot-variantes"
+  },
+  "activitybanner/activity_boss": {
+   "firma": "99a6355785178efcf4bd25714cadac85",
+   "md5": "7ff678496206725663a48276c5a0ff1b",
+   "tamaño": 46667,
+   "de": "_rot-variantes"
+  }
+ }
+}

@@ -1,36 +1,132 @@
 {
  "rotacion": "r07",
- "armado": "2026-12-18 17:37:08",
+ "armado": "2026-12-25 23:24:28",
  "paquetes": {
   "mainuibanner/temp10": {
-   "firma": "fcad8ddcc36ef964fc735c65bd105a30",
-   "md5": "251e46bbf3bfca7daa3dfa2330f269bb",
-   "tamaño": 184096,
+   "firma": "647675b48c3e495044893d916442c753",
+   "md5": "9ecefe0dc081b5d5907970669899f09d",
+   "tamaño": 184227,
    "de": "_rot-pantalla"
   },
   "mainuibanner/temp1": {
-   "firma": "c010ecdc8e4dbda4ff06a8d004b27e9b",
-   "md5": "2f2d69df868df8bfe12c2e362c095522",
-   "tamaño": 147684,
+   "firma": "41e26b5762b29f591001e375a340d757",
+   "md5": "c8aaabfaf8a0eb7c06c086c8ab20980c",
+   "tamaño": 145243,
    "de": "_rot-pantalla"
   },
   "mainuibanner/temp2": {
-   "firma": "3736c996086e079e2cc66aa6e9183694",
-   "md5": "677dbb8ce6f2ac6273283ec8ae22c8e1",
-   "tamaño": 141588,
+   "firma": "73d28562c37bc0db91be62674ee45c73",
+   "md5": "fc62e6b052e09436698ddabd2fea0b41",
+   "tamaño": 142658,
    "de": "_rot-pantalla"
   },
   "mainuibanner/temp3": {
-   "firma": "2381f5d1bed3194a6f838ab9e05b2ba7",
-   "md5": "931a4f717de996707245a6537be343d7",
-   "tamaño": 144690,
+   "firma": "f39f295067f8fed4fa659e29c0b2186c",
+   "md5": "20c7fa50e64a3eec0947ec5adac4e0d1",
+   "tamaño": 144600,
    "de": "_rot-pantalla"
   },
   "mainuibanner/temp4": {
-   "firma": "bdd999a7dfef2943d8893322bf1940a1",
-   "md5": "21b86384523ba0835f0f26de17a14538",
-   "tamaño": 144080,
+   "firma": "8e45635991c8b4ebd5fd855c93711052",
+   "md5": "77d45441a6f42cb3657f2dd4b711410d",
+   "tamaño": 145809,
    "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp5": {
+   "firma": "6cc729c7b901757e2db2e88809b06360",
+   "md5": "efed003a8b654aa05e6f07a443f24503",
+   "tamaño": 143052,
+   "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp6": {
+   "firma": "de59a1f2376c5ad6fdd8de5c230611bd",
+   "md5": "b602a38fcd37587cdb0cf8f3971978a3",
+   "tamaño": 141684,
+   "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp7": {
+   "firma": "a49e08f513d75197f47a8e6f657e84ec",
+   "md5": "09f453bccad5db80868ada40282625c7",
+   "tamaño": 141638,
+   "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp8": {
+   "firma": "94bb83c3ad3830dedafe0d2f8ed5105b",
+   "md5": "969f79ceb134d2d59a9acfe135f6cd54",
+   "tamaño": 142231,
+   "de": "_rot-pantalla"
+  },
+  "mainuibanner/temp9": {
+   "firma": "1f78e492d2a7c507980526d44f4e0fff",
+   "md5": "0999ed1ea8d5105975b01c99059a34f3",
+   "tamaño": 142376,
+   "de": "_rot-pantalla"
+  },
+  "ui/activityuipage/royalfortunepage_atlas": {
+   "firma": "adc1e39156c339ea802c747d91282ecd",
+   "md5": "62d53029de736ef618657eaf032bac85",
+   "tamaño": 2647674,
+   "de": "_rot-variantes"
+  },
+  "ui/activityuipage/monopolyptpage_atlas": {
+   "firma": "2a649f4615df9e987949c3ffacbea1b1",
+   "md5": "4cce9d00006c5b6c4492b3132fc3b250",
+   "tamaño": 572372,
+   "de": "_rot-variantes"
+  },
+  "ui/activityuipage/neihuadaskinpage_atlas": {
+   "firma": "ca4955da0c2cdc31b2130bf9ce80bb93",
+   "md5": "b2c495a04bdfd9cf3d9cccb3fc37e4e0",
+   "tamaño": 485117,
+   "de": "_rot-variantes"
+  },
+  "ui/activityuipage/bulvxieerspskinpage_atlas": {
+   "firma": "d1a5110decc702acc67678d39ce3fe1f",
+   "md5": "565dbe08427d6448c5f7401dc826ac5c",
+   "tamaño": 452333,
+   "de": "_rot-variantes"
+  },
+  "bg/bg_worldcruise_1": {
+   "firma": "5d4071a133d15f85129c831ab157a71c",
+   "md5": "1d40f03d0607e4a6dece36ef38400672",
+   "tamaño": 1268044,
+   "de": "_rot-variantes"
+  },
+  "ui/activityuipage/newserverloginpage_atlas": {
+   "firma": "6288a51055d92b328d7e9ac746550af1",
+   "md5": "71eef3c5a6e7f839e06dc1ec2a5d1070",
+   "tamaño": 795664,
+   "de": "_rot-variantes"
+  },
+  "ui/prayhomepage_atlas": {
+   "firma": "c124c519efe91d00cdf417cb6429ae22",
+   "md5": "a75b72e3a1611aaf90b0af3e337c8481",
+   "tamaño": 533185,
+   "de": "_rot-variantes"
+  },
+  "ui/praybuildsuccesspage_atlas": {
+   "firma": "4c901882266d624056acbd804efd149a",
+   "md5": "1d1cf2154aa1fbe7ef34ca19026ce726",
+   "tamaño": 1679688,
+   "de": "_rot-variantes"
+  },
+  "loadingbg/bg_build_1": {
+   "firma": "5978b715a7eea05f8d660e9fa927f4cd",
+   "md5": "1489bc553ae3036e31b2130646e8a0c7",
+   "tamaño": 475194,
+   "de": "_rot-variantes"
+  },
+  "loadingbg/bg_build_2": {
+   "firma": "246529010f92f4a4ced7c4c98a958a75",
+   "md5": "e722818710c6519b697e700c079d771f",
+   "tamaño": 476684,
+   "de": "_rot-variantes"
+  },
+  "loadingbg/bg_build_3": {
+   "firma": "5b8c6ef81071a0e53c7014d0360e28ff",
+   "md5": "849f0f069a579fd6c114a5bf4bd0e8d0",
+   "tamaño": 471087,
+   "de": "_rot-variantes"
   }
  }
 }

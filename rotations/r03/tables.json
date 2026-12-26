@@ -32,7 +32,7 @@
    "param": [
     "scene activity",
     {
-     "id": 50003
+     "id": 30758
     }
    ],
    "pic": "temp1",
@@ -44,7 +44,7 @@
    "param": [
     "scene activity",
     {
-     "id": 50166
+     "id": 30714
     }
    ],
    "pic": "temp2",
@@ -56,7 +56,7 @@
    "param": [
     "scene activity",
     {
-     "id": 4941
+     "id": 30746
     }
    ],
    "pic": "temp3",
@@ -68,7 +68,7 @@
    "param": [
     "scene activity",
     {
-     "id": 4866
+     "id": 30340
     }
    ],
    "pic": "temp4",
@@ -80,7 +80,7 @@
    "param": [
     "scene activity",
     {
-     "id": 4919
+     "id": 30459
     }
    ],
    "pic": "temp5",
@@ -92,7 +92,7 @@
    "param": [
     "scene activity",
     {
-     "id": 5994
+     "id": 30370
     }
    ],
    "pic": "temp6",
@@ -104,10 +104,34 @@
    "param": [
     "scene activity",
     {
-     "id": 4888
+     "id": 30292
     }
    ],
    "pic": "temp7",
+   "time": "always",
+   "type": 2
+  },
+  "9008": {
+   "id": 9008,
+   "param": [
+    "scene activity",
+    {
+     "id": 30427
+    }
+   ],
+   "pic": "temp8",
+   "time": "always",
+   "type": 2
+  },
+  "9009": {
+   "id": 9009,
+   "param": [
+    "scene activity",
+    {
+     "id": 30499
+    }
+   ],
+   "pic": "temp9",
    "time": "always",
    "type": 2
   }

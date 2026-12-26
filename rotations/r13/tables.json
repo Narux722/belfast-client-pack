@@ -32,7 +32,7 @@
    "param": [
     "scene core activity",
     {
-     "coreName": "ShadowCityCoreActivityUI"
+     "coreName": "ActivityRemasterCoreActivityAdaptUI"
     }
    ],
    "pic": "temp1",
@@ -42,9 +42,9 @@
   "9002": {
    "id": 9002,
    "param": [
-    "scene core activity",
+    "scene activity",
     {
-     "coreName": "StarsCityCoreActivityUI"
+     "id": 5621
     }
    ],
    "pic": "temp2",
@@ -54,9 +54,9 @@
   "9003": {
    "id": 9003,
    "param": [
-    "scene core activity",
+    "scene activity",
     {
-     "coreName": "WindFogCorridorCoreActivityUI"
+     "id": 5543
     }
    ],
    "pic": "temp3",
@@ -68,46 +68,10 @@
    "param": [
     "scene activity",
     {
-     "id": 7000
+     "id": 5581
     }
    ],
    "pic": "temp4",
-   "time": "always",
-   "type": 2
-  },
-  "9005": {
-   "id": 9005,
-   "param": [
-    "scene core activity",
-    {
-     "coreName": "VeritasAcademyCoreActivityUI"
-    }
-   ],
-   "pic": "temp5",
-   "time": "always",
-   "type": 2
-  },
-  "9006": {
-   "id": 9006,
-   "param": [
-    "scene core activity",
-    {
-     "coreName": "TwoPointFiveCoreActivityUI"
-    }
-   ],
-   "pic": "temp6",
-   "time": "always",
-   "type": 2
-  },
-  "9007": {
-   "id": 9007,
-   "param": [
-    "scene core activity",
-    {
-     "coreName": "WindFogCorridorCoreActivityUI"
-    }
-   ],
-   "pic": "temp7",
    "time": "always",
    "type": 2
   }

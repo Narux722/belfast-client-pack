@@ -32,7 +32,7 @@
    "param": [
     "scene activity",
     {
-     "id": 5951
+     "id": 50003
     }
    ],
    "pic": "temp1",
@@ -44,7 +44,7 @@
    "param": [
     "scene activity",
     {
-     "id": 50825
+     "id": 50166
     }
    ],
    "pic": "temp2",
@@ -54,9 +54,9 @@
   "9003": {
    "id": 9003,
    "param": [
-    "scene core activity",
+    "scene activity",
     {
-     "coreName": "ALYCoreActivityUI"
+     "id": 4932
     }
    ],
    "pic": "temp3",
@@ -68,7 +68,7 @@
    "param": [
     "scene activity",
     {
-     "id": 50013
+     "id": 4941
     }
    ],
    "pic": "temp4",
@@ -78,9 +78,9 @@
   "9005": {
    "id": 9005,
    "param": [
-    "scene core activity",
+    "scene activity",
     {
-     "coreName": "BRSCoreActivityUI"
+     "id": 4871
     }
    ],
    "pic": "temp5",
@@ -90,9 +90,10 @@
   "9006": {
    "id": 9006,
    "param": [
-    "scene activity",
+    "act boss battle",
     {
-     "id": 5981
+     "bossActID": 4915,
+     "showAni": true
     }
    ],
    "pic": "temp6",
@@ -104,10 +105,34 @@
    "param": [
     "scene activity",
     {
-     "id": 50030
+     "id": 4974
     }
    ],
    "pic": "temp7",
+   "time": "always",
+   "type": 2
+  },
+  "9008": {
+   "id": 9008,
+   "param": [
+    "scene activity",
+    {
+     "id": 4950
+    }
+   ],
+   "pic": "temp8",
+   "time": "always",
+   "type": 2
+  },
+  "9009": {
+   "id": 9009,
+   "param": [
+    "scene activity",
+    {
+     "id": 4882
+    }
+   ],
+   "pic": "temp9",
    "time": "always",
    "type": 2
   }

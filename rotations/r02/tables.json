@@ -32,7 +32,7 @@
    "param": [
     "scene activity",
     {
-     "id": 5860
+     "id": 30284
     }
    ],
    "pic": "temp1",
@@ -44,7 +44,7 @@
    "param": [
     "scene activity",
     {
-     "id": 5749
+     "id": 30118
     }
    ],
    "pic": "temp2",
@@ -54,9 +54,9 @@
   "9003": {
    "id": 9003,
    "param": [
-    "scene core activity",
+    "scene activity",
     {
-     "coreName": "RyzaCoreActivityUI"
+     "id": 30143
     }
    ],
    "pic": "temp3",
@@ -68,7 +68,7 @@
    "param": [
     "scene activity",
     {
-     "id": 4663
+     "id": 30215
     }
    ],
    "pic": "temp4",
@@ -80,7 +80,7 @@
    "param": [
     "scene activity",
     {
-     "id": 5890
+     "id": 30156
     }
    ],
    "pic": "temp5",
@@ -92,7 +92,7 @@
    "param": [
     "scene activity",
     {
-     "id": 4635
+     "id": 30109
     }
    ],
    "pic": "temp6",
@@ -104,7 +104,7 @@
    "param": [
     "scene activity",
     {
-     "id": 4598
+     "id": 30248
     }
    ],
    "pic": "temp7",
@@ -116,7 +116,7 @@
    "param": [
     "scene activity",
     {
-     "id": 4793
+     "id": 30154
     }
    ],
    "pic": "temp8",
@@ -128,7 +128,7 @@
    "param": [
     "scene activity",
     {
-     "id": 4683
+     "id": 30202
     }
    ],
    "pic": "temp9",
